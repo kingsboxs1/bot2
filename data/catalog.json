@@ -1,0 +1,5773 @@
+{
+  "elektronnye": {
+    "brand01": {
+      "products": [
+        {
+          "id": "p1",
+          "name": "Вишня",
+          "desc": "Сочный и сладкий вкус спелой вишни с лёгкой кислинкой.",
+          "price": 1690,
+          "category_key": "elektronnye",
+          "brand_name": "Waka 20.000",
+          "brand_key": "brand01",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p10",
+          "name": "Киви маракуйя гуава",
+          "desc": "Экзотический микс киви, маракуйи и гуавы с ярким тропическим ароматом.",
+          "price": 1690,
+          "category_key": "elektronnye",
+          "brand_name": "Waka 20.000",
+          "brand_key": "brand01",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p11",
+          "name": "Минеральная вода",
+          "desc": "Чистый и освежающий вкус, напоминающий прохладную газированную воду.",
+          "price": 1690,
+          "category_key": "elektronnye",
+          "brand_name": "Waka 20.000",
+          "brand_key": "brand01",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p12",
+          "name": "Клубника арбуз",
+          "desc": "Летнее сочетание сладкой клубники и сочного арбуза.",
+          "price": 1690,
+          "category_key": "elektronnye",
+          "brand_name": "Waka 20.000",
+          "brand_key": "brand01",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p13",
+          "name": "Арбуз жвачка",
+          "desc": "Сладкий вкус арбуза с нотками фруктовой жвачки.",
+          "price": 1690,
+          "category_key": "elektronnye",
+          "brand_name": "Waka 20.000",
+          "brand_key": "brand01",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p14",
+          "name": "Арбуз вишня",
+          "desc": "Яркий микс сладкого арбуза и спелой вишни.",
+          "price": 1690,
+          "category_key": "elektronnye",
+          "brand_name": "Waka 20.000",
+          "brand_key": "brand01",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p15",
+          "name": "Черника клюква вишня",
+          "desc": "Сложный ягодный букет с черникой, клюквой и вишней.",
+          "price": 1690,
+          "category_key": "elektronnye",
+          "brand_name": "Waka 20.000",
+          "brand_key": "brand01",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p2",
+          "name": "Сакура виноград",
+          "desc": "Нежное сочетание цветочных нот сакуры и сладкого винограда.",
+          "price": 1690,
+          "category_key": "elektronnye",
+          "brand_name": "Waka 20.000",
+          "brand_key": "brand01",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p3",
+          "name": "Клюква виноград",
+          "desc": "Яркая кислинка клюквы в дуэте с сочным виноградом.",
+          "price": 1690,
+          "category_key": "elektronnye",
+          "brand_name": "Waka 20.000",
+          "brand_key": "brand01",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p394",
+          "name": "Клубника виноград",
+          "desc": "Удар свежести: сочная клубника и сладкий виноград.",
+          "price": 1690,
+          "category_key": "elektronnye",
+          "brand_name": "Waka 20.000",
+          "brand_key": "brand01",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p396",
+          "name": "Голубая малина мята",
+          "desc": "Свежий взрыв голубой малины с прохладой мятной прохлады.",
+          "price": 1690,
+          "category_key": "elektronnye",
+          "brand_name": "Waka 20.000",
+          "brand_key": "brand01",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p398",
+          "name": "Капучино",
+          "desc": "Согревающий вкус сливочного кофе с воздушной пенкой.",
+          "price": 1690,
+          "category_key": "elektronnye",
+          "brand_name": "Waka 20.000",
+          "brand_key": "brand01",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p4",
+          "name": "Клубника киви",
+          "desc": "Сладкая клубника с освежающим экзотическим послевкусием киви.",
+          "price": 1690,
+          "category_key": "elektronnye",
+          "brand_name": "Waka 20.000",
+          "brand_key": "brand01",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p5",
+          "name": "Клубника малина",
+          "desc": "Классическое сочетание спелой клубники и ароматной малины.",
+          "price": 1690,
+          "category_key": "elektronnye",
+          "brand_name": "Waka 20.000",
+          "brand_key": "brand01",
+          "stock": 4,
+          "in_reserve": false
+        },
+        {
+          "id": "p6",
+          "name": "Черника малина",
+          "desc": "Насыщенный ягодный микс черники и малины с лёгкой кислинкой.",
+          "price": 1690,
+          "category_key": "elektronnye",
+          "brand_name": "Waka 20.000",
+          "brand_key": "brand01",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p7",
+          "name": "Голубая малина ежевика",
+          "desc": "Яркий вкус голубой малины в сочетании с нежной ежевикой.",
+          "price": 1690,
+          "category_key": "elektronnye",
+          "brand_name": "Waka 20.000",
+          "brand_key": "brand01",
+          "stock": 3,
+          "in_reserve": false
+        },
+        {
+          "id": "p8",
+          "name": "Тройные ягоды",
+          "desc": "Сочный коктейль из нескольких ягод с богатым ароматом.",
+          "price": 1690,
+          "category_key": "elektronnye",
+          "brand_name": "Waka 20.000",
+          "brand_key": "brand01",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p9",
+          "name": "Малиновая кола",
+          "desc": "Освежающий вкус классической колы с ягодными нотками малины.",
+          "price": 1690,
+          "category_key": "elektronnye",
+          "brand_name": "Waka 20.000",
+          "brand_key": "brand01",
+          "stock": 3,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "strong",
+      "image_url": "/static/images/brands/b9316cd8-9917-4f57-9a55-52d64a69267b.png",
+      "name": "Waka 20.000",
+      "description": "Бренд Waka 20.0001"
+    },
+    "brand02": {
+      "products": [
+        {
+          "id": "p100",
+          "name": "Виноград",
+          "desc": "Сочный вкус спелого винограда.",
+          "price": 850,
+          "category_key": "elektronnye",
+          "brand_name": "Elux 15.000",
+          "brand_key": "brand02",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p101",
+          "name": "Фантазия",
+          "desc": "Яркий микс фруктовых вкусов с освежающим акцентом.",
+          "price": 850,
+          "category_key": "elektronnye",
+          "brand_name": "Elux 15.000",
+          "brand_key": "brand02",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p98",
+          "name": "Киви гуава",
+          "desc": "Экзотическое сочетание кислого киви и сладкой гуавы.",
+          "price": 850,
+          "category_key": "elektronnye",
+          "brand_name": "Elux 15.000",
+          "brand_key": "brand02",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p99",
+          "name": "Персик манго",
+          "desc": "Сочный и сладкий дуэт манго и персика.",
+          "price": 850,
+          "category_key": "elektronnye",
+          "brand_name": "Elux 15.000",
+          "brand_key": "brand02",
+          "stock": 0,
+          "in_reserve": true
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand03": {
+      "products": [
+        {
+          "id": "p102",
+          "name": "Табак ваниль",
+          "desc": "Классический табачный вкус с мягкой ванильной сладостью.",
+          "price": 1250,
+          "category_key": "elektronnye",
+          "brand_name": "Vozol 20.000",
+          "brand_key": "brand03",
+          "stock": 0,
+          "in_reserve": true
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand04": {
+      "products": [
+        {
+          "id": "p103",
+          "name": "Вишня",
+          "desc": "Сочный и насыщенный вкус спелой вишни.",
+          "price": 1500,
+          "category_key": "elektronnye",
+          "brand_name": "Jackbar 20.000",
+          "brand_key": "brand04",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p104",
+          "name": "Виноград лёд",
+          "desc": "Сладкий виноград с лёгкой прохладой.",
+          "price": 1500,
+          "category_key": "elektronnye",
+          "brand_name": "Jackbar 20.000",
+          "brand_key": "brand04",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p105",
+          "name": "Вишня малина дыня",
+          "desc": "Яркий фруктовый коктейль из вишни, малины и дыни.",
+          "price": 1500,
+          "category_key": "elektronnye",
+          "brand_name": "Jackbar 20.000",
+          "brand_key": "brand04",
+          "stock": 1,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "strong"
+    },
+    "brand05": {
+      "products": [
+        {
+          "id": "p106",
+          "name": "Ананасовый энергетик",
+          "desc": "Экзотический вкус ананаса с бодрящим энергетическим акцентом.",
+          "price": 1300,
+          "category_key": "elektronnye",
+          "brand_name": "IZI 20.000",
+          "brand_key": "brand05",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p107",
+          "name": "Лимон лайм энергетик",
+          "desc": "Кисло-свежий лимон и лайм с энергичным оттенком.",
+          "price": 1300,
+          "category_key": "elektronnye",
+          "brand_name": "IZI 20.000",
+          "brand_key": "brand05",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p108",
+          "name": "Черника",
+          "desc": "Насыщенный вкус спелой черники.",
+          "price": 1300,
+          "category_key": "elektronnye",
+          "brand_name": "IZI 20.000",
+          "brand_key": "brand05",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p109",
+          "name": "Грейпфрут лимон",
+          "desc": "Цитрусовый микс грейпфрута и лимона.",
+          "price": 1300,
+          "category_key": "elektronnye",
+          "brand_name": "IZI 20.000",
+          "brand_key": "brand05",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p110",
+          "name": "Гранат смородина",
+          "desc": "Яркое сочетание сладкого граната и кислой смородины.",
+          "price": 1300,
+          "category_key": "elektronnye",
+          "brand_name": "IZI 20.000",
+          "brand_key": "brand05",
+          "stock": 1,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand06": {
+      "products": [
+        {
+          "id": "p111",
+          "name": "Грейпфрут мята",
+          "desc": "Освежающий микс сочного грейпфрута и мяты.",
+          "price": 1280,
+          "category_key": "elektronnye",
+          "brand_name": "Fumo 18.000",
+          "brand_key": "brand06",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p112",
+          "name": "Лимон клюква груша",
+          "desc": "Фруктово-ягодный коктейль лимона, клюквы и сладкой груши.",
+          "price": 1280,
+          "category_key": "elektronnye",
+          "brand_name": "Fumo 18.000",
+          "brand_key": "brand06",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p113",
+          "name": "Бабл гам",
+          "desc": "Сладкий вкус жвачки из детства.",
+          "price": 1280,
+          "category_key": "elektronnye",
+          "brand_name": "Fumo 18.000",
+          "brand_key": "brand06",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p114",
+          "name": "Вишня виноград",
+          "desc": "Насыщенный дуэт вишни и винограда.",
+          "price": 1280,
+          "category_key": "elektronnye",
+          "brand_name": "Fumo 18.000",
+          "brand_key": "brand06",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p115",
+          "name": "Газировка с лемонграссом",
+          "desc": "Игривый вкус газировки с цитрусовыми нотками лемонграсса.",
+          "price": 1280,
+          "category_key": "elektronnye",
+          "brand_name": "Fumo 18.000",
+          "brand_key": "brand06",
+          "stock": 1,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand07": {
+      "products": [
+        {
+          "id": "p117",
+          "name": "Черника лёд",
+          "desc": "Насыщенная черника с лёгкой мятной прохладой.",
+          "price": 1000,
+          "category_key": "elektronnye",
+          "brand_name": "Podonki & Malaysian 24.000",
+          "brand_key": "brand07",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p118",
+          "name": "Маракуйя апельсин",
+          "desc": "Яркий экзотический микс маракуйи и апельсина.",
+          "price": 1000,
+          "category_key": "elektronnye",
+          "brand_name": "Podonki & Malaysian 24.000",
+          "brand_key": "brand07",
+          "stock": 0,
+          "in_reserve": true
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand08": {
+      "products": [
+        {
+          "id": "p119",
+          "name": "Клубника манго",
+          "desc": "Сладкий дуэт клубники и сочного манго.",
+          "price": 1200,
+          "category_key": "elektronnye",
+          "brand_name": "Mk 20.000",
+          "brand_key": "brand08",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p120",
+          "name": "Малина грейпфрут",
+          "desc": "Яркая малина с кислинкой грейпфрута.",
+          "price": 1200,
+          "category_key": "elektronnye",
+          "brand_name": "Mk 20.000",
+          "brand_key": "brand08",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p121",
+          "name": "Персик ягоды",
+          "desc": "Нежный персик в сочетании с лесными ягодами.",
+          "price": 1200,
+          "category_key": "elektronnye",
+          "brand_name": "Mk 20.000",
+          "brand_key": "brand08",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p122",
+          "name": "Клубника мята лимонад",
+          "desc": "Освежающий микс клубники, мяты и лимонада.",
+          "price": 1200,
+          "category_key": "elektronnye",
+          "brand_name": "Mk 20.000",
+          "brand_key": "brand08",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p123",
+          "name": "Манго ананас",
+          "desc": "Тропическое сочетание манго и ананаса.",
+          "price": 1200,
+          "category_key": "elektronnye",
+          "brand_name": "Mk 20.000",
+          "brand_key": "brand08",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p124",
+          "name": "Вишнёвая кола",
+          "desc": "Яркий вкус газировки с нотами вишни.",
+          "price": 1200,
+          "category_key": "elektronnye",
+          "brand_name": "Mk 20.000",
+          "brand_key": "brand08",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p125",
+          "name": "Яблоко персик",
+          "desc": "Сочное яблоко в дуэте с нежным персиком.",
+          "price": 1200,
+          "category_key": "elektronnye",
+          "brand_name": "Mk 20.000",
+          "brand_key": "brand08",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p544",
+          "name": "Виноград лёд",
+          "desc": "Сочная сладость с морозной прохладой.",
+          "price": 1200,
+          "category_key": "elektronnye",
+          "brand_name": "Mk 20.000",
+          "brand_key": "brand08",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p546",
+          "name": "Мята",
+          "desc": "Классическая свежесть с чистым ментоловым вкусом.",
+          "price": 1200,
+          "category_key": "elektronnye",
+          "brand_name": "Mk 20.000",
+          "brand_key": "brand08",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p548",
+          "name": "Мята дыня",
+          "desc": "Нежная сладость дыни с лёгкой мятной прохладой.",
+          "price": 1200,
+          "category_key": "elektronnye",
+          "brand_name": "Mk 20.000",
+          "brand_key": "brand08",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p550",
+          "name": "Зелёное яблоко",
+          "desc": "Хрустящая кислинка и свежесть спелого яблока.",
+          "price": 1200,
+          "category_key": "elektronnye",
+          "brand_name": "Mk 20.000",
+          "brand_key": "brand08",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p552",
+          "name": "Клубника банан",
+          "desc": "Сладкий дуэт спелой клубники и нежного банана.",
+          "price": 1200,
+          "category_key": "elektronnye",
+          "brand_name": "Mk 20.000",
+          "brand_key": "brand08",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p554",
+          "name": "Чёрная смородина лёд",
+          "desc": "Бархатная ягода с холодным послевкусием.",
+          "price": 1200,
+          "category_key": "elektronnye",
+          "brand_name": "Mk 20.000",
+          "brand_key": "brand08",
+          "stock": 2,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand09": {
+      "products": [
+        {
+          "id": "p126",
+          "name": "Матча мята",
+          "desc": "Необычное сочетание зелёного чая матча и свежей мяты.",
+          "price": 1300,
+          "category_key": "elektronnye",
+          "brand_name": "Puffmi 12.000",
+          "brand_key": "brand09",
+          "stock": 1,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "light"
+    },
+    "brand10": {
+      "products": [
+        {
+          "id": "p127",
+          "name": "Клубника банан",
+          "desc": "Классический фруктовый микс клубники и банана.",
+          "price": 1500,
+          "category_key": "elektronnye",
+          "brand_name": "Rick and Morty 25.000",
+          "brand_key": "brand10",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p128",
+          "name": "Арбуз киви",
+          "desc": "Сладкий арбуз с кислинкой киви.",
+          "price": 1500,
+          "category_key": "elektronnye",
+          "brand_name": "Rick and Morty 25.000",
+          "brand_key": "brand10",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p129",
+          "name": "Клубника черника",
+          "desc": "Ягодный дуэт клубники и черники.",
+          "price": 1500,
+          "category_key": "elektronnye",
+          "brand_name": "Rick and Morty 25.000",
+          "brand_key": "brand10",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p130",
+          "name": "Малиновый мармелад",
+          "desc": "Яркий вкус сладкого малинового мармелада.",
+          "price": 1500,
+          "category_key": "elektronnye",
+          "brand_name": "Rick and Morty 25.000",
+          "brand_key": "brand10",
+          "stock": 0,
+          "in_reserve": true
+        }
+      ],
+      "in_reserve": false,
+      "strength": "strong"
+    },
+    "brand11": {
+      "products": [
+        {
+          "id": "p131",
+          "name": "Арбуз мята",
+          "desc": "Сочный арбуз с освежающей мятой.",
+          "price": 990,
+          "category_key": "elektronnye",
+          "brand_name": "Husky 12.000",
+          "brand_key": "brand11",
+          "stock": 1,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand12": {
+      "products": [
+        {
+          "id": "p132",
+          "name": "Виноград яблоко",
+          "desc": "Сладкий виноград в дуэте с сочным яблоком.",
+          "price": 950,
+          "category_key": "elektronnye",
+          "brand_name": "Bubble Mon 15.000",
+          "brand_key": "brand12",
+          "stock": 0,
+          "in_reserve": true
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand13": {
+      "products": [
+        {
+          "id": "p133",
+          "name": "Гранатовый лимонад",
+          "desc": "Яркий вкус граната с кислинкой лимонада.",
+          "price": 600,
+          "category_key": "elektronnye",
+          "brand_name": "Packspod 5.000",
+          "brand_key": "brand13",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p134",
+          "name": "Мармеладные мишки",
+          "desc": "Сладкий фруктовый вкус жевательных мармеладок.",
+          "price": 600,
+          "category_key": "elektronnye",
+          "brand_name": "Packspod 5.000",
+          "brand_key": "brand13",
+          "stock": 1,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "light"
+    },
+    "brand17": {
+      "products": [
+        {
+          "id": "p16",
+          "name": "Вишнёвый сад",
+          "desc": "Яркий вкус спелых вишен с лёгкой кислинкой и насыщенным ароматом.",
+          "price": 1600,
+          "category_key": "elektronnye",
+          "brand_name": "Elfbar 33.000",
+          "brand_key": "brand17",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p17",
+          "name": "Вишня гранат ананас",
+          "desc": "Экзотический коктейль из сладкой вишни, сочного граната и тропического ананаса.",
+          "price": 1600,
+          "category_key": "elektronnye",
+          "brand_name": "Elfbar 33.000",
+          "brand_key": "brand17",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p18",
+          "name": "Виноград лёд",
+          "desc": "Сладкий виноград с освежающим ледяным холодком.",
+          "price": 1600,
+          "category_key": "elektronnye",
+          "brand_name": "Elfbar 33.000",
+          "brand_key": "brand17",
+          "stock": 0,
+          "in_reserve": true
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand21": {
+      "products": [
+        {
+          "id": "p19",
+          "name": "Виноград лёд",
+          "desc": "Сладкий виноград с освежающим ледяным холодком.",
+          "price": 1400,
+          "category_key": "elektronnye",
+          "brand_name": "Elfbar 30.000",
+          "brand_key": "brand21",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p20",
+          "name": "Кислое яблоко арбуз",
+          "desc": "Сочетание кислинки зелёного яблока и сладкого арбуза.",
+          "price": 1400,
+          "category_key": "elektronnye",
+          "brand_name": "Elfbar 30.000",
+          "brand_key": "brand21",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p21",
+          "name": "Чай лимон лайм",
+          "desc": "Ароматный чай с освежающими цитрусовыми нотами лимона и лайма.",
+          "price": 1400,
+          "category_key": "elektronnye",
+          "brand_name": "Elfbar 30.000",
+          "brand_key": "brand21",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p22",
+          "name": "Лайм кола",
+          "desc": "Яркий вкус классической колы с кисловатым оттенком лайма.",
+          "price": 1400,
+          "category_key": "elektronnye",
+          "brand_name": "Elfbar 30.000",
+          "brand_key": "brand21",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p23",
+          "name": "Леденец кислая вишня",
+          "desc": "Сладкий леденец с насыщенным вкусом кислой вишни.",
+          "price": 1400,
+          "category_key": "elektronnye",
+          "brand_name": "Elfbar 30.000",
+          "brand_key": "brand21",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p24",
+          "name": "Вишня гранат клюква",
+          "desc": "Сочный ягодный коктейль из вишни, граната и клюквы.",
+          "price": 1400,
+          "category_key": "elektronnye",
+          "brand_name": "Elfbar 30.000",
+          "brand_key": "brand21",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p25",
+          "name": "Киви маракуйя гуава",
+          "desc": "Экзотический микс тропических фруктов: киви, маракуйи и гуавы.",
+          "price": 1400,
+          "category_key": "elektronnye",
+          "brand_name": "Elfbar 30.000",
+          "brand_key": "brand21",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p26",
+          "name": "Арбуз лёд",
+          "desc": "Сочный арбуз с лёгким охлаждающим эффектом.",
+          "price": 1400,
+          "category_key": "elektronnye",
+          "brand_name": "Elfbar 30.000",
+          "brand_key": "brand21",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p27",
+          "name": "Кислая клубника питайя",
+          "desc": "Необычное сочетание сладкой клубники и экзотической питахайи с кислинкой.",
+          "price": 1400,
+          "category_key": "elektronnye",
+          "brand_name": "Elfbar 30.000",
+          "brand_key": "brand21",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p28",
+          "name": "Чай лесные ягоды",
+          "desc": "Ароматный чай с насыщенным вкусом лесных ягод.",
+          "price": 1400,
+          "category_key": "elektronnye",
+          "brand_name": "Elfbar 30.000",
+          "brand_key": "brand21",
+          "stock": 3,
+          "in_reserve": false
+        },
+        {
+          "id": "p29",
+          "name": "Ежевика клюква",
+          "desc": "Ягодный дуэт ежевики и кислой клюквы с ярким послевкусием.",
+          "price": 1400,
+          "category_key": "elektronnye",
+          "brand_name": "Elfbar 30.000",
+          "brand_key": "brand21",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p30",
+          "name": "Леденец кислое яблоко",
+          "desc": "Сладкий леденец с ярким вкусом кислого яблока.",
+          "price": 1400,
+          "category_key": "elektronnye",
+          "brand_name": "Elfbar 30.000",
+          "brand_key": "brand21",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p31",
+          "name": "Черника роза мята",
+          "desc": "Необычный микс черники, нежных лепестков розы и освежающей мяты.",
+          "price": 1400,
+          "category_key": "elektronnye",
+          "brand_name": "Elfbar 30.000",
+          "brand_key": "brand21",
+          "stock": 1,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand38": {
+      "products": [
+        {
+          "id": "p32",
+          "name": "Киви маракуйя гуава",
+          "desc": "Тропическое сочетание сладкого киви, маракуйи и гуавы с насыщенным ароматом.",
+          "price": 1500,
+          "category_key": "elektronnye",
+          "brand_name": "Elfbar 25.000",
+          "brand_key": "brand38",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p33",
+          "name": "Персик ягоды",
+          "desc": "Нежный вкус спелого персика с добавлением лесных ягод.",
+          "price": 1500,
+          "category_key": "elektronnye",
+          "brand_name": "Elfbar 25.000",
+          "brand_key": "brand38",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p34",
+          "name": "Виноград вишня",
+          "desc": "Яркое сочетание сладкого винограда и сочной вишни.",
+          "price": 1500,
+          "category_key": "elektronnye",
+          "brand_name": "Elfbar 25.000",
+          "brand_key": "brand38",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p35",
+          "name": "Черника лёд",
+          "desc": "Свежая черника с охлаждающим ледяным послевкусием.",
+          "price": 1500,
+          "category_key": "elektronnye",
+          "brand_name": "Elfbar 25.000",
+          "brand_key": "brand38",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p36",
+          "name": "Клубника виноград",
+          "desc": "Сладкая клубника в дуэте с сочным виноградом.",
+          "price": 1500,
+          "category_key": "elektronnye",
+          "brand_name": "Elfbar 25.000",
+          "brand_key": "brand38",
+          "stock": 1,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand58": {
+      "products": [
+        {
+          "id": "p37",
+          "name": "Кислая клубника питайя",
+          "desc": "Яркий микс сладкой клубники и экзотической питахайи с освежающей кислинкой.",
+          "price": 1600,
+          "category_key": "elektronnye",
+          "brand_name": "Lost Mary 30.000",
+          "brand_key": "brand58",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p38",
+          "name": "Кислый виноград лёд",
+          "desc": "Насыщенный виноград с кислинкой и холодным ледяным послевкусием.",
+          "price": 1600,
+          "category_key": "elektronnye",
+          "brand_name": "Lost Mary 30.000",
+          "brand_key": "brand58",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p39",
+          "name": "Ананас гранат",
+          "desc": "Экзотический вкус сладкого ананаса и сочного граната.",
+          "price": 1600,
+          "category_key": "elektronnye",
+          "brand_name": "Lost Mary 30.000",
+          "brand_key": "brand58",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p40",
+          "name": "Виноград клюква",
+          "desc": "Сочетание спелого винограда и кислой клюквы.",
+          "price": 1600,
+          "category_key": "elektronnye",
+          "brand_name": "Lost Mary 30.000",
+          "brand_key": "brand58",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p41",
+          "name": "Клубника вишня малина",
+          "desc": "Ягодный коктейль из клубники, вишни и малины с насыщенным ароматом.",
+          "price": 1600,
+          "category_key": "elektronnye",
+          "brand_name": "Lost Mary 30.000",
+          "brand_key": "brand58",
+          "stock": 0,
+          "in_reserve": true
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand66": {
+      "products": [
+        {
+          "id": "p42",
+          "name": "Кислая ежевика",
+          "desc": "Яркий вкус сочной ежевики с выраженной кислинкой.",
+          "price": 1500,
+          "category_key": "elektronnye",
+          "brand_name": "Funky & Lost 30.000",
+          "brand_key": "brand66",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p43",
+          "name": "Кислое яблоко вишня",
+          "desc": "Освежающее сочетание кислого яблока и сладкой вишни.",
+          "price": 1500,
+          "category_key": "elektronnye",
+          "brand_name": "Funky & Lost 30.000",
+          "brand_key": "brand66",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p44",
+          "name": "Черника роза мята",
+          "desc": "Необычный микс черники, лепестков розы и освежающей мяты.",
+          "price": 1500,
+          "category_key": "elektronnye",
+          "brand_name": "Funky & Lost 30.000",
+          "brand_key": "brand66",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p45",
+          "name": "Лимонад груша",
+          "desc": "Сладкий лимонад с нежным вкусом спелой груши.",
+          "price": 1500,
+          "category_key": "elektronnye",
+          "brand_name": "Funky & Lost 30.000",
+          "brand_key": "brand66",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p46",
+          "name": "Кислый виноград лёд",
+          "desc": "Насыщенный виноград с лёгкой кислинкой и холодным ледяным акцентом.",
+          "price": 1500,
+          "category_key": "elektronnye",
+          "brand_name": "Funky & Lost 30.000",
+          "brand_key": "brand66",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p47",
+          "name": "Китайский зелёный чай",
+          "desc": "Тонкий и свежий вкус классического зелёного чая.",
+          "price": 1500,
+          "category_key": "elektronnye",
+          "brand_name": "Funky & Lost 30.000",
+          "brand_key": "brand66",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p48",
+          "name": "Лимон лайм чай со льдом",
+          "desc": "Освежающий микс лимона, лайма и холодного зелёного чая.",
+          "price": 1500,
+          "category_key": "elektronnye",
+          "brand_name": "Funky & Lost 30.000",
+          "brand_key": "brand66",
+          "stock": 0,
+          "in_reserve": true
+        }
+      ],
+      "in_reserve": false,
+      "strength": "strong"
+    },
+    "brand68": {
+      "products": [
+        {
+          "id": "p478",
+          "name": "Клубника вишня",
+          "desc": "Сладкий дуэт сочной клубники и кисловатой вишни.",
+          "price": 1490,
+          "category_key": "elektronnye",
+          "brand_name": "Vozol 40.000",
+          "brand_key": "brand68",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p480",
+          "name": "Черника лёд",
+          "desc": "Глубокая черника с морозной прохладой.",
+          "price": 1490,
+          "category_key": "elektronnye",
+          "brand_name": "Vozol 40.000",
+          "brand_key": "brand68",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p482",
+          "name": "Клубника персик",
+          "desc": "Нежное сочетание спелой клубники и бархатного персика.",
+          "price": 1490,
+          "category_key": "elektronnye",
+          "brand_name": "Vozol 40.000",
+          "brand_key": "brand68",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p484",
+          "name": "Черника малина лёд",
+          "desc": "Яркий ягодный микс с ледяным выдохом.",
+          "price": 1490,
+          "category_key": "elektronnye",
+          "brand_name": "Vozol 40.000",
+          "brand_key": "brand68",
+          "stock": 0,
+          "in_reserve": true
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand69": {
+      "products": [
+        {
+          "id": "p486",
+          "name": "Голубая малина лимонад",
+          "desc": "Игривая газированная сладость с ягодной основой.",
+          "price": 850,
+          "category_key": "elektronnye",
+          "brand_name": "Tyson 12.000",
+          "brand_key": "brand69",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p488",
+          "name": "Клубничное пирожное",
+          "desc": "Нежный десерт со вкусом спелой клубники и бисквита.",
+          "price": 850,
+          "category_key": "elektronnye",
+          "brand_name": "Tyson 12.000",
+          "brand_key": "brand69",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p490",
+          "name": "Персик лёд",
+          "desc": "Сочная сладость персика с освежающим холодком.",
+          "price": 850,
+          "category_key": "elektronnye",
+          "brand_name": "Tyson 12.000",
+          "brand_key": "brand69",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p492",
+          "name": "Кокос",
+          "desc": "Сливочно-тропический вкус с нежной сладостью.",
+          "price": 850,
+          "category_key": "elektronnye",
+          "brand_name": "Tyson 12.000",
+          "brand_key": "brand69",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p494",
+          "name": "Яблоко дыня",
+          "desc": "Хрустящая свежесть яблока и сочность дыни.",
+          "price": 850,
+          "category_key": "elektronnye",
+          "brand_name": "Tyson 12.000",
+          "brand_key": "brand69",
+          "stock": 1,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand70": {
+      "products": [
+        {
+          "id": "p49",
+          "name": "Виноград сладкая вата",
+          "desc": "Насыщенный вкус спелого винограда с нежной сладкой ватой.",
+          "price": 850,
+          "category_key": "elektronnye",
+          "brand_name": "Rifbar 25.000",
+          "brand_key": "brand70",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p50",
+          "name": "Пина колада",
+          "desc": "Тропический коктейль ананаса и кокоса с лёгкой сливочной ноткой.",
+          "price": 850,
+          "category_key": "elektronnye",
+          "brand_name": "Rifbar 25.000",
+          "brand_key": "brand70",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p51",
+          "name": "Тройные ягоды",
+          "desc": "Яркий ягодный микс с богатым ароматом и сладкой кислинкой.",
+          "price": 850,
+          "category_key": "elektronnye",
+          "brand_name": "Rifbar 25.000",
+          "brand_key": "brand70",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p52",
+          "name": "Клубника манго",
+          "desc": "Сладкая клубника в сочетании с сочным экзотическим манго.",
+          "price": 850,
+          "category_key": "elektronnye",
+          "brand_name": "Rifbar 25.000",
+          "brand_key": "brand70",
+          "stock": 0,
+          "in_reserve": true
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand71": {
+      "products": [
+        {
+          "id": "p496",
+          "name": "Кислое яблоко",
+          "desc": "Хрустящая свежесть с яркой кислинкой.",
+          "price": 1100,
+          "category_key": "elektronnye",
+          "brand_name": "Aerovibe 20.000",
+          "brand_key": "brand71",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p498",
+          "name": "Ягодная мята",
+          "desc": "Сочный микс ягод с прохладной мятой.",
+          "price": 1100,
+          "category_key": "elektronnye",
+          "brand_name": "Aerovibe 20.000",
+          "brand_key": "brand71",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p500",
+          "name": "Капучино",
+          "desc": "Нежный кофе с молочной пенкой.",
+          "price": 1100,
+          "category_key": "elektronnye",
+          "brand_name": "Aerovibe 20.000",
+          "brand_key": "brand71",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p502",
+          "name": "Тройной виноград",
+          "desc": "Насыщенный вкус спелого винограда.",
+          "price": 1100,
+          "category_key": "elektronnye",
+          "brand_name": "Aerovibe 20.000",
+          "brand_key": "brand71",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p504",
+          "name": "Лимон",
+          "desc": "Освежающий цитрусовый взрыв.",
+          "price": 1100,
+          "category_key": "elektronnye",
+          "brand_name": "Aerovibe 20.000",
+          "brand_key": "brand71",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p506",
+          "name": "Вишня малин лимонад",
+          "desc": "Игривый газированный ягодный коктейль.",
+          "price": 1100,
+          "category_key": "elektronnye",
+          "brand_name": "Aerovibe 20.000",
+          "brand_key": "brand71",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p508",
+          "name": "Черника энергетик",
+          "desc": "Бодрящий союз черники и энергетика.",
+          "price": 1100,
+          "category_key": "elektronnye",
+          "brand_name": "Aerovibe 20.000",
+          "brand_key": "brand71",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p510",
+          "name": "Виноградная жвачка",
+          "desc": "Сладкий вкус жевательной резинки.",
+          "price": 1100,
+          "category_key": "elektronnye",
+          "brand_name": "Aerovibe 20.000",
+          "brand_key": "brand71",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p512",
+          "name": "Ягодная кола",
+          "desc": "Классическая кола с ягодным послевкусием.",
+          "price": 1100,
+          "category_key": "elektronnye",
+          "brand_name": "Aerovibe 20.000",
+          "brand_key": "brand71",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p514",
+          "name": "Тройные ягоды",
+          "desc": "Гармония трёх сочных ягод.",
+          "price": 1100,
+          "category_key": "elektronnye",
+          "brand_name": "Aerovibe 20.000",
+          "brand_key": "brand71",
+          "stock": 1,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand72": {
+      "products": [
+        {
+          "id": "p516",
+          "name": "Ягодный скитлс",
+          "desc": "Взрывной микс сочных ягод с кисло-сладкими нотами.",
+          "price": 1650,
+          "category_key": "elektronnye",
+          "brand_name": "Pafos 20.000",
+          "brand_key": "brand72",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p518",
+          "name": "Ананас личи",
+          "desc": "Тропический дуэт сочного ананаса и нежного личи.",
+          "price": 1650,
+          "category_key": "elektronnye",
+          "brand_name": "Pafos 20.000",
+          "brand_key": "brand72",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p520",
+          "name": "Вишня кола",
+          "desc": "Классическая кола с яркой вишнёвой сладостью.",
+          "price": 1650,
+          "category_key": "elektronnye",
+          "brand_name": "Pafos 20.000",
+          "brand_key": "brand72",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p522",
+          "name": "Клубника арбуз",
+          "desc": "Летнее сочетание спелой клубники и свежего арбуза.",
+          "price": 1650,
+          "category_key": "elektronnye",
+          "brand_name": "Pafos 20.000",
+          "brand_key": "brand72",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p53",
+          "name": "Клюква содовая",
+          "desc": "Освежающий вкус кислой клюквы с лёгкой газированной ноткой.",
+          "price": 1650,
+          "category_key": "elektronnye",
+          "brand_name": "Pafos 20.000",
+          "brand_key": "brand72",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p54",
+          "name": "Грейпфрут",
+          "desc": "Яркий цитрусовый вкус свежего грейпфрута с характерной кислинкой.",
+          "price": 1650,
+          "category_key": "elektronnye",
+          "brand_name": "Pafos 20.000",
+          "brand_key": "brand72",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p55",
+          "name": "Дикие ягоды",
+          "desc": "Насыщенный ягодный коктейль с богатым ароматом лесных плодов.",
+          "price": 1650,
+          "category_key": "elektronnye",
+          "brand_name": "Pafos 20.000",
+          "brand_key": "brand72",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p56",
+          "name": "Ягодный йогурт",
+          "desc": "Нежный сливочный йогурт с добавлением сладких ягод.",
+          "price": 1650,
+          "category_key": "elektronnye",
+          "brand_name": "Pafos 20.000",
+          "brand_key": "brand72",
+          "stock": 0,
+          "in_reserve": true
+        }
+      ],
+      "in_reserve": false,
+      "strength": "strong"
+    },
+    "brand73": {
+      "products": [
+        {
+          "id": "p524",
+          "name": "Вишня лимон",
+          "desc": "Кисло-сладкий дуэт с цитрусовой свежестью.",
+          "price": 1600,
+          "category_key": "elektronnye",
+          "brand_name": "Puffmi 25.000",
+          "brand_key": "brand73",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p526",
+          "name": "Клубника киви",
+          "desc": "Нежная сладость и тропическая кислинка.",
+          "price": 1600,
+          "category_key": "elektronnye",
+          "brand_name": "Puffmi 25.000",
+          "brand_key": "brand73",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p528",
+          "name": "Черника малина",
+          "desc": "Глубокий ягодный микс с сочным послевкусием.",
+          "price": 1600,
+          "category_key": "elektronnye",
+          "brand_name": "Puffmi 25.000",
+          "brand_key": "brand73",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p530",
+          "name": "Ананасовый лимонад",
+          "desc": "Тропическая газированная свежесть.",
+          "price": 1600,
+          "category_key": "elektronnye",
+          "brand_name": "Puffmi 25.000",
+          "brand_key": "brand73",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p532",
+          "name": "Лайм мята энергетик",
+          "desc": "Бодрящий взрыв цитруса и ментола.",
+          "price": 1600,
+          "category_key": "elektronnye",
+          "brand_name": "Puffmi 25.000",
+          "brand_key": "brand73",
+          "stock": 1,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand74": {
+      "products": [
+        {
+          "id": "p534",
+          "name": "Вишнёвая кола",
+          "desc": "Игривое сочетание сладкой газировки и сочной вишни.",
+          "price": 900,
+          "category_key": "elektronnye",
+          "brand_name": "Lost Mary 12.000",
+          "brand_key": "brand74",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p536",
+          "name": "Яблоко маракуйя киви",
+          "desc": "Освежающий тропический микс с кислинкой.",
+          "price": 900,
+          "category_key": "elektronnye",
+          "brand_name": "Lost Mary 12.000",
+          "brand_key": "brand74",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p538",
+          "name": "Вишня лайм лёд",
+          "desc": "Яркий цитрусовый взрыв с вишней и холодком.",
+          "price": 900,
+          "category_key": "elektronnye",
+          "brand_name": "Lost Mary 12.000",
+          "brand_key": "brand74",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p540",
+          "name": "Ананас питайя грейпфрут",
+          "desc": "Экзотический фруктовый букет.",
+          "price": 900,
+          "category_key": "elektronnye",
+          "brand_name": "Lost Mary 12.000",
+          "brand_key": "brand74",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p542",
+          "name": "Черника малина лимонад",
+          "desc": "Игривый газированный ягодный коктейль.",
+          "price": 900,
+          "category_key": "elektronnye",
+          "brand_name": "Lost Mary 12.000",
+          "brand_key": "brand74",
+          "stock": 1,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand76": {
+      "products": [
+        {
+          "id": "p57",
+          "name": "Черешня дыня",
+          "desc": "Сладкое сочетание спелой черешни и освежающей дыни.",
+          "price": 1700,
+          "category_key": "elektronnye",
+          "brand_name": "Gang 18.000",
+          "brand_key": "brand76",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p58",
+          "name": "Смузи вишня банан",
+          "desc": "Нежный фруктовый смузи с яркой вишней и мягким вкусом банана.",
+          "price": 1700,
+          "category_key": "elektronnye",
+          "brand_name": "Gang 18.000",
+          "brand_key": "brand76",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p59",
+          "name": "Арбуз черника",
+          "desc": "Сочный арбуз в дуэте с ароматной черникой.",
+          "price": 1700,
+          "category_key": "elektronnye",
+          "brand_name": "Gang 18.000",
+          "brand_key": "brand76",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p60",
+          "name": "Фанта земляника",
+          "desc": "Ягодная земляника с игривыми нотками газированной фанты.",
+          "price": 1700,
+          "category_key": "elektronnye",
+          "brand_name": "Gang 18.000",
+          "brand_key": "brand76",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p61",
+          "name": "Черника вишня мята",
+          "desc": "Яркий ягодный микс черники и вишни с освежающей мятой.",
+          "price": 1700,
+          "category_key": "elektronnye",
+          "brand_name": "Gang 18.000",
+          "brand_key": "brand76",
+          "stock": 1,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "strong"
+    },
+    "brand77": {
+      "products": [
+        {
+          "id": "p62",
+          "name": "Мороженое с голубикой",
+          "desc": "Нежное сливочное мороженое с ярким вкусом голубики.",
+          "price": 1700,
+          "category_key": "elektronnye",
+          "brand_name": "Gang 20.000",
+          "brand_key": "brand77",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p63",
+          "name": "Тропическая жвачка",
+          "desc": "Сочный тропический микс с оттенком сладкой жвачки.",
+          "price": 1700,
+          "category_key": "elektronnye",
+          "brand_name": "Gang 20.000",
+          "brand_key": "brand77",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p64",
+          "name": "Малина смородина",
+          "desc": "Яркий ягодный дуэт сладкой малины и кислой смородины.",
+          "price": 1700,
+          "category_key": "elektronnye",
+          "brand_name": "Gang 20.000",
+          "brand_key": "brand77",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p65",
+          "name": "Смузи земляника черешня",
+          "desc": "Фруктовый смузи из ароматной земляники и сладкой черешни.",
+          "price": 1700,
+          "category_key": "elektronnye",
+          "brand_name": "Gang 20.000",
+          "brand_key": "brand77",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p66",
+          "name": "Тропические лесные ягоды",
+          "desc": "Насыщенный вкус лесных ягод с тропическим акцентом.",
+          "price": 1700,
+          "category_key": "elektronnye",
+          "brand_name": "Gang 20.000",
+          "brand_key": "brand77",
+          "stock": 0,
+          "in_reserve": true
+        }
+      ],
+      "in_reserve": false,
+      "strength": "strong"
+    },
+    "brand78": {
+      "products": [
+        {
+          "id": "p67",
+          "name": "Ванильная кола",
+          "desc": "Сладкая ваниль в сочетании с классической колой.",
+          "price": 1650,
+          "category_key": "elektronnye",
+          "brand_name": "Gang 16.000",
+          "brand_key": "brand78",
+          "stock": 1,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "strong"
+    },
+    "brand79": {
+      "products": [
+        {
+          "id": "p68",
+          "name": "Грейпфрут гуава клюква",
+          "desc": "Яркий цитрусово-ягодный микс грейпфрута, гуавы и клюквы.",
+          "price": 1800,
+          "category_key": "elektronnye",
+          "brand_name": "Gang 25.000",
+          "brand_key": "brand79",
+          "stock": 1,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "strong"
+    },
+    "brand80": {
+      "products": [
+        {
+          "id": "p69",
+          "name": "Личи лёд",
+          "desc": "Сочный личи с освежающим холодком.",
+          "price": 590,
+          "category_key": "elektronnye",
+          "brand_name": "Funkylands 6.000",
+          "brand_key": "brand80",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p70",
+          "name": "Чёрная малина лёд",
+          "desc": "Насыщенная чёрная малина с ледяной свежестью.",
+          "price": 590,
+          "category_key": "elektronnye",
+          "brand_name": "Funkylands 6.000",
+          "brand_key": "brand80",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p71",
+          "name": "Арбуз лёд",
+          "desc": "Сочный арбуз с прохладным послевкусием.",
+          "price": 590,
+          "category_key": "elektronnye",
+          "brand_name": "Funkylands 6.000",
+          "brand_key": "brand80",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p72",
+          "name": "Клубника лёд",
+          "desc": "Сладкая клубника с освежающим холодом.",
+          "price": 590,
+          "category_key": "elektronnye",
+          "brand_name": "Funkylands 6.000",
+          "brand_key": "brand80",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p73",
+          "name": "Клубника киви лёд",
+          "desc": "Фруктовый дуэт клубники и киви с лёгкой прохладой.",
+          "price": 590,
+          "category_key": "elektronnye",
+          "brand_name": "Funkylands 6.000",
+          "brand_key": "brand80",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p74",
+          "name": "Колумбийский кофе лёд",
+          "desc": "Ароматный колумбийский кофе с ледяным акцентом.",
+          "price": 590,
+          "category_key": "elektronnye",
+          "brand_name": "Funkylands 6.000",
+          "brand_key": "brand80",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p75",
+          "name": "Кола лёд",
+          "desc": "Классическая газированная кола с освежающим холодком.",
+          "price": 590,
+          "category_key": "elektronnye",
+          "brand_name": "Funkylands 6.000",
+          "brand_key": "brand80",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p76",
+          "name": "Киви маракуйя гуава",
+          "desc": "Экзотический микс из киви, маракуйи и гуавы.",
+          "price": 590,
+          "category_key": "elektronnye",
+          "brand_name": "Funkylands 6.000",
+          "brand_key": "brand80",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p77",
+          "name": "Персиковый сок",
+          "desc": "Нежный и сладкий вкус спелого персика.",
+          "price": 590,
+          "category_key": "elektronnye",
+          "brand_name": "Funkylands 6.000",
+          "brand_key": "brand80",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p78",
+          "name": "Двойное яблоко",
+          "desc": "Сочный и ароматный вкус красного и зелёного яблока.",
+          "price": 590,
+          "category_key": "elektronnye",
+          "brand_name": "Funkylands 6.000",
+          "brand_key": "brand80",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p79",
+          "name": "Ананас киви лёд",
+          "desc": "Тропическое сочетание ананаса и киви с холодком.",
+          "price": 590,
+          "category_key": "elektronnye",
+          "brand_name": "Funkylands 6.000",
+          "brand_key": "brand80",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p80",
+          "name": "Крем табак",
+          "desc": "Насыщенный табачный вкус с нежными кремовыми нотами.",
+          "price": 590,
+          "category_key": "elektronnye",
+          "brand_name": "Funkylands 6.000",
+          "brand_key": "brand80",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p81",
+          "name": "Банан лёд",
+          "desc": "Сладкий спелый банан с лёгкой прохладой.",
+          "price": 590,
+          "category_key": "elektronnye",
+          "brand_name": "Funkylands 6.000",
+          "brand_key": "brand80",
+          "stock": 1,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "light"
+    },
+    "brand81": {
+      "products": [
+        {
+          "id": "p82",
+          "name": "Клубника киви",
+          "desc": "Яркое сочетание сладкой клубники и освежающего киви.",
+          "price": 1500,
+          "category_key": "elektronnye",
+          "brand_name": "Waka 10.000",
+          "brand_key": "brand81",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p83",
+          "name": "Клубника банан",
+          "desc": "Нежный микс клубники и спелого банана.",
+          "price": 1500,
+          "category_key": "elektronnye",
+          "brand_name": "Waka 10.000",
+          "brand_key": "brand81",
+          "stock": 0,
+          "in_reserve": true
+        }
+      ],
+      "in_reserve": false,
+      "strength": "strong"
+    },
+    "brand82": {
+      "products": [
+        {
+          "id": "p84",
+          "name": "Мятный спрайт",
+          "desc": "Свежий цитрусовый лимонад с мятным холодком.",
+          "price": 1200,
+          "category_key": "elektronnye",
+          "brand_name": "Vvild 28.000",
+          "brand_key": "brand82",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p85",
+          "name": "Виноград",
+          "desc": "Сочный вкус спелого винограда.",
+          "price": 1200,
+          "category_key": "elektronnye",
+          "brand_name": "Vvild 28.000",
+          "brand_key": "brand82",
+          "stock": 1,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "strong"
+    },
+    "brand83": {
+      "products": [
+        {
+          "id": "p86",
+          "name": "Апероль",
+          "desc": "Лёгкий цитрусово-ягодный вкус коктейля Апероль.",
+          "price": 680,
+          "category_key": "elektronnye",
+          "brand_name": "INFLAVE 9.000",
+          "brand_key": "brand83",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p87",
+          "name": "Жасмин персик",
+          "desc": "Ароматный жасмин с нежным вкусом спелого персика.",
+          "price": 680,
+          "category_key": "elektronnye",
+          "brand_name": "INFLAVE 9.000",
+          "brand_key": "brand83",
+          "stock": 0,
+          "in_reserve": true
+        }
+      ],
+      "in_reserve": false,
+      "strength": "light"
+    },
+    "brand84": {
+      "products": [
+        {
+          "id": "p88",
+          "name": "Мята",
+          "desc": "Классическая свежая мята.",
+          "price": 300,
+          "category_key": "elektronnye",
+          "brand_name": "CUBE 5.000",
+          "brand_key": "brand84",
+          "stock": 0,
+          "in_reserve": true
+        }
+      ],
+      "in_reserve": false,
+      "strength": "light"
+    },
+    "brand85": {
+      "products": [
+        {
+          "id": "p89",
+          "name": "Клубника киви",
+          "desc": "Яркое сочетание сладкой клубники и освежающего киви.",
+          "price": 750,
+          "category_key": "elektronnye",
+          "brand_name": "Snoopysmoke 15.000",
+          "brand_key": "brand85",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p90",
+          "name": "Виноград лёд",
+          "desc": "Сочный виноград с лёгкой прохладой.",
+          "price": 750,
+          "category_key": "elektronnye",
+          "brand_name": "Snoopysmoke 15.000",
+          "brand_key": "brand85",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p91",
+          "name": "Вишнёвая кола",
+          "desc": "Освежающий вкус колы с ароматом вишни.",
+          "price": 750,
+          "category_key": "elektronnye",
+          "brand_name": "Snoopysmoke 15.000",
+          "brand_key": "brand85",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p92",
+          "name": "Черника мармеладные мишки",
+          "desc": "Сладкая черника с нотками фруктовых мармеладных мишек.",
+          "price": 750,
+          "category_key": "elektronnye",
+          "brand_name": "Snoopysmoke 15.000",
+          "brand_key": "brand85",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p93",
+          "name": "Ананас кокос",
+          "desc": "Тропический микс сладкого ананаса и кокоса.",
+          "price": 750,
+          "category_key": "elektronnye",
+          "brand_name": "Snoopysmoke 15.000",
+          "brand_key": "brand85",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p94",
+          "name": "Клубника ананас кокос",
+          "desc": "Яркий фруктовый коктейль клубники, ананаса и кокоса.",
+          "price": 750,
+          "category_key": "elektronnye",
+          "brand_name": "Snoopysmoke 15.000",
+          "brand_key": "brand85",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p95",
+          "name": "Клубника банан",
+          "desc": "Нежный микс клубники и спелого банана.",
+          "price": 750,
+          "category_key": "elektronnye",
+          "brand_name": "Snoopysmoke 15.000",
+          "brand_key": "brand85",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p96",
+          "name": "Мята",
+          "desc": "Классическая свежая мята.",
+          "price": 750,
+          "category_key": "elektronnye",
+          "brand_name": "Snoopysmoke 15.000",
+          "brand_key": "brand85",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p97",
+          "name": "Арбуз мята",
+          "desc": "Сочный арбуз с освежающим ментоловым оттенком.",
+          "price": 750,
+          "category_key": "elektronnye",
+          "brand_name": "Snoopysmoke 15.000",
+          "brand_key": "brand85",
+          "stock": 0,
+          "in_reserve": true
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    }
+  },
+  "zhidkosti": {
+    "brand14": {
+      "products": [
+        {
+          "id": "p135",
+          "name": "Мятный тик-так",
+          "desc": "Освежающий мятный вкус конфет тик-так.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Duall Extreme",
+          "brand_key": "brand14",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p136",
+          "name": "Клубничный тик-так",
+          "desc": "Сладкая клубника с ноткой освежающих конфет.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Duall Extreme",
+          "brand_key": "brand14",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p137",
+          "name": "Кислый лимон лайм",
+          "desc": "Яркий кислый микс лимона и лайма.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Duall Extreme",
+          "brand_key": "brand14",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p138",
+          "name": "Яблоко виноград лёд",
+          "desc": "Фруктовый дуэт яблока и винограда с холодком.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Duall Extreme",
+          "brand_key": "brand14",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p139",
+          "name": "Клубника сладкая мята",
+          "desc": "Нежная клубника с освежающей сладкой мятой.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Duall Extreme",
+          "brand_key": "brand14",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p140",
+          "name": "Арбуз холс",
+          "desc": "Сочный арбуз с холодком леденцов Halls.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Duall Extreme",
+          "brand_key": "brand14",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p141",
+          "name": "Ледяной спрайт арбуз",
+          "desc": "Газированный вкус спрайта с арбузом и холодком.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Duall Extreme",
+          "brand_key": "brand14",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p142",
+          "name": "Ледяная вишня клубника",
+          "desc": "Яркий ягодный микс вишни и клубники с холодком.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Duall Extreme",
+          "brand_key": "brand14",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p143",
+          "name": "Зелёное яблоко тик-так",
+          "desc": "Свежесть зелёного яблока с нотками конфет тик-так.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Duall Extreme",
+          "brand_key": "brand14",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p144",
+          "name": "Энергетик лёд",
+          "desc": "Энергетический вкус с освежающим холодком.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Duall Extreme",
+          "brand_key": "brand14",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p432",
+          "name": "Фанта черника лёд",
+          "desc": "Игривая газировка с сочной черникой и прохладой.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Duall Extreme",
+          "brand_key": "brand14",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p434",
+          "name": "Апельсин лёд",
+          "desc": "Яркий взрыв цитруса с ледяным выдохом.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Duall Extreme",
+          "brand_key": "brand14",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p436",
+          "name": "Яблоко лёд",
+          "desc": "Хрустящая свежесть зелёного яблока с охлаждающим эффектом.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Duall Extreme",
+          "brand_key": "brand14",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p438",
+          "name": "Жвачка клубника банан",
+          "desc": "Вкус детства: сладкая клубника и спелый банан.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Duall Extreme",
+          "brand_key": "brand14",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p440",
+          "name": "Лимонный холс",
+          "desc": "Терпкая цитрусовая свежесть, как у леденца.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Duall Extreme",
+          "brand_key": "brand14",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p442",
+          "name": "Персиковое шампанское",
+          "desc": "Игристая нежность спелого персика.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Duall Extreme",
+          "brand_key": "brand14",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p444",
+          "name": "Мороженое с вишней",
+          "desc": "Сливочная сладость с кислинкой вишнёвого джема.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Duall Extreme",
+          "brand_key": "brand14",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p446",
+          "name": "Виноград лёд",
+          "desc": "Сочная сладость с морозной прохладой.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Duall Extreme",
+          "brand_key": "brand14",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p448",
+          "name": "Апельсиновый тик-так",
+          "desc": "Знакомый освежающий цитрусовый вкус.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Duall Extreme",
+          "brand_key": "brand14",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p450",
+          "name": "Фанта виноград лёд",
+          "desc": "Газированный виноградный взрыв с холодком.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Duall Extreme",
+          "brand_key": "brand14",
+          "stock": 1,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "strong"
+    },
+    "brand15": {
+      "products": [
+        {
+          "id": "p145",
+          "name": "Алыча с брусникой",
+          "desc": "Кисло-сладкая алыча в дуэте с брусникой.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Монашка Кислая",
+          "brand_key": "brand15",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p146",
+          "name": "Клюква лимон",
+          "desc": "Освежающая кислинка клюквы и лимона.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Монашка Кислая",
+          "brand_key": "brand15",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p147",
+          "name": "Энергетик маракуйя",
+          "desc": "Тропическая маракуйя с нотками энергетика.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Монашка Кислая",
+          "brand_key": "brand15",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p148",
+          "name": "Кислый грейпфрут",
+          "desc": "Яркий и насыщенный вкус грейпфрута с кислинкой.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Монашка Кислая",
+          "brand_key": "brand15",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p149",
+          "name": "Нектарин со сливой",
+          "desc": "Сладкий нектарин с лёгкой кислинкой сливы.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Монашка Кислая",
+          "brand_key": "brand15",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p150",
+          "name": "Ананас малина",
+          "desc": "Сочный ананас с ароматной малиной.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Монашка Кислая",
+          "brand_key": "brand15",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p151",
+          "name": "Брусника клюква",
+          "desc": "Ягодный микс брусники и клюквы.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Монашка Кислая",
+          "brand_key": "brand15",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p152",
+          "name": "Скитлс с лимоном",
+          "desc": "Яркий вкус конфет Skittles с лимонной кислинкой.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Монашка Кислая",
+          "brand_key": "brand15",
+          "stock": 0,
+          "in_reserve": true
+        }
+      ],
+      "in_reserve": false,
+      "strength": "strong"
+    },
+    "brand16": {
+      "products": [
+        {
+          "id": "p153",
+          "name": "Апельсин грейпфрут",
+          "desc": "Цитрусовый микс апельсина и грейпфрута.",
+          "price": 480,
+          "category_key": "zhidkosti",
+          "brand_name": "Грех",
+          "brand_key": "brand16",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p154",
+          "name": "Вишнёвый компот",
+          "desc": "Насыщенный вкус домашнего вишнёвого компота.",
+          "price": 480,
+          "category_key": "zhidkosti",
+          "brand_name": "Грех",
+          "brand_key": "brand16",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p155",
+          "name": "Вишня персик мята",
+          "desc": "Ягодно-фруктовый микс с лёгкой прохладой мяты.",
+          "price": 480,
+          "category_key": "zhidkosti",
+          "brand_name": "Грех",
+          "brand_key": "brand16",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p156",
+          "name": "Ананас кокос",
+          "desc": "Тропическое сочетание ананаса и кокоса.",
+          "price": 480,
+          "category_key": "zhidkosti",
+          "brand_name": "Грех",
+          "brand_key": "brand16",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p157",
+          "name": "Медовая дыня с арбузом",
+          "desc": "Сладкая дыня с арбузной свежестью.",
+          "price": 480,
+          "category_key": "zhidkosti",
+          "brand_name": "Грех",
+          "brand_key": "brand16",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p158",
+          "name": "Экзотический микс",
+          "desc": "Яркий фруктово-ягодный коктейль.",
+          "price": 480,
+          "category_key": "zhidkosti",
+          "brand_name": "Грех",
+          "brand_key": "brand16",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p159",
+          "name": "Нектарин дыня",
+          "desc": "Сладкий нектарин в сочетании с дыней.",
+          "price": 480,
+          "category_key": "zhidkosti",
+          "brand_name": "Грех",
+          "brand_key": "brand16",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p160",
+          "name": "Брусника клюква малина",
+          "desc": "Кисло-ягодный микс брусники, клюквы и малины.",
+          "price": 480,
+          "category_key": "zhidkosti",
+          "brand_name": "Грех",
+          "brand_key": "brand16",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p161",
+          "name": "Киви яблоко",
+          "desc": "Свежее сочетание киви и яблока.",
+          "price": 480,
+          "category_key": "zhidkosti",
+          "brand_name": "Грех",
+          "brand_key": "brand16",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p162",
+          "name": "Манго ананас",
+          "desc": "Тропический дуэт манго и ананаса.",
+          "price": 480,
+          "category_key": "zhidkosti",
+          "brand_name": "Грех",
+          "brand_key": "brand16",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p400",
+          "name": "Вишня барбарис",
+          "desc": "Яркий тандем кислой вишни и терпкого барбариса.",
+          "price": 480,
+          "category_key": "zhidkosti",
+          "brand_name": "Грех",
+          "brand_key": "brand16",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p402",
+          "name": "Спелая малина вишня",
+          "desc": "Сочная сладость малины и нежная кислинка вишни.",
+          "price": 480,
+          "category_key": "zhidkosti",
+          "brand_name": "Грех",
+          "brand_key": "brand16",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p404",
+          "name": "Земляника черника",
+          "desc": "Сладкий букет спелой земляники с глубоким послевкусием черники.",
+          "price": 480,
+          "category_key": "zhidkosti",
+          "brand_name": "Грех",
+          "brand_key": "brand16",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p406",
+          "name": "Смородина виноград",
+          "desc": "Сочная сладость винограда с яркой кислинкой чёрной смородины.",
+          "price": 480,
+          "category_key": "zhidkosti",
+          "brand_name": "Грех",
+          "brand_key": "brand16",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p408",
+          "name": "Зелёный виноград киви",
+          "desc": "Освежающая сладость зелёного винограда с лёгкой кислинкой киви.",
+          "price": 480,
+          "category_key": "zhidkosti",
+          "brand_name": "Грех",
+          "brand_key": "brand16",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p410",
+          "name": "Энергетик клубника виноград",
+          "desc": "Заряд сладкой клубники и бодрящей свежести зелёного винограда.",
+          "price": 480,
+          "category_key": "zhidkosti",
+          "brand_name": "Грех",
+          "brand_key": "brand16",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p412",
+          "name": "Клубника смородина мята",
+          "desc": "Сочный дуэт клубники и смородины с прохладой мяты.",
+          "price": 480,
+          "category_key": "zhidkosti",
+          "brand_name": "Грех",
+          "brand_key": "brand16",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p414",
+          "name": "Малина черника клюква",
+          "desc": "Яркий микс сладкой малины, сочной черники и терпкой клюквы.",
+          "price": 480,
+          "category_key": "zhidkosti",
+          "brand_name": "Грех",
+          "brand_key": "brand16",
+          "stock": 0,
+          "in_reserve": true
+        }
+      ],
+      "in_reserve": false,
+      "strength": "strong"
+    },
+    "brand18": {
+      "products": [
+        {
+          "id": "p163",
+          "name": "Малина персик лёд",
+          "desc": "Сочный персик и малина с ледяной свежестью.",
+          "price": 370,
+          "category_key": "zhidkosti",
+          "brand_name": "Yummy",
+          "brand_key": "brand18",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p164",
+          "name": "Кола вишня",
+          "desc": "Освежающая кола с кисло-сладкой вишней.",
+          "price": 370,
+          "category_key": "zhidkosti",
+          "brand_name": "Yummy",
+          "brand_key": "brand18",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p165",
+          "name": "Смородина голубика",
+          "desc": "Яркий ягодный микс смородины и голубики.",
+          "price": 370,
+          "category_key": "zhidkosti",
+          "brand_name": "Yummy",
+          "brand_key": "brand18",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p166",
+          "name": "Кислый ананас",
+          "desc": "Тропический ананас с выраженной кислинкой.",
+          "price": 370,
+          "category_key": "zhidkosti",
+          "brand_name": "Yummy",
+          "brand_key": "brand18",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p167",
+          "name": "Смородина малина лёд",
+          "desc": "Ягодный микс смородины и малины с прохладой.",
+          "price": 370,
+          "category_key": "zhidkosti",
+          "brand_name": "Yummy",
+          "brand_key": "brand18",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p168",
+          "name": "Малина дыня лёд",
+          "desc": "Сладкая дыня и малина с ледяной свежестью.",
+          "price": 370,
+          "category_key": "zhidkosti",
+          "brand_name": "Yummy",
+          "brand_key": "brand18",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p169",
+          "name": "Морс из диких ягод",
+          "desc": "Натуральный морс из лесных ягод.",
+          "price": 370,
+          "category_key": "zhidkosti",
+          "brand_name": "Yummy",
+          "brand_key": "brand18",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p170",
+          "name": "Энергетик лёд",
+          "desc": "Освежающий вкус энергетика с прохладой.",
+          "price": 370,
+          "category_key": "zhidkosti",
+          "brand_name": "Yummy",
+          "brand_key": "brand18",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p171",
+          "name": "Кислая малина",
+          "desc": "Яркая малина с насыщенной кислинкой.",
+          "price": 370,
+          "category_key": "zhidkosti",
+          "brand_name": "Yummy",
+          "brand_key": "brand18",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p172",
+          "name": "Киви яблоко лёд",
+          "desc": "Фруктовый дуэт киви и яблока со льдом.",
+          "price": 370,
+          "category_key": "zhidkosti",
+          "brand_name": "Yummy",
+          "brand_key": "brand18",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p173",
+          "name": "Кислая клюква малина",
+          "desc": "Кисло-ягодный микс клюквы и малины.",
+          "price": 370,
+          "category_key": "zhidkosti",
+          "brand_name": "Yummy",
+          "brand_key": "brand18",
+          "stock": 1,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand19": {
+      "products": [
+        {
+          "id": "p174",
+          "name": "Тархун со льдом",
+          "desc": "Классический тархун с лёгкой прохладой.",
+          "price": 400,
+          "category_key": "zhidkosti",
+          "brand_name": "Skala",
+          "brand_key": "brand19",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p175",
+          "name": "Чёрная смородина со льдом",
+          "desc": "Ягодная смородина с добавлением льда.",
+          "price": 400,
+          "category_key": "zhidkosti",
+          "brand_name": "Skala",
+          "brand_key": "brand19",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p176",
+          "name": "Клюква лёд",
+          "desc": "Освежающая кислая клюква со льдом.",
+          "price": 400,
+          "category_key": "zhidkosti",
+          "brand_name": "Skala",
+          "brand_key": "brand19",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p177",
+          "name": "Вишня лёд",
+          "desc": "Сочная вишня с освежающей прохладой.",
+          "price": 400,
+          "category_key": "zhidkosti",
+          "brand_name": "Skala",
+          "brand_key": "brand19",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p179",
+          "name": "Сибирский лимонад",
+          "desc": "Яркий лимонад с лёгкой кислинкой.",
+          "price": 400,
+          "category_key": "zhidkosti",
+          "brand_name": "Skala",
+          "brand_key": "brand19",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p180",
+          "name": "Тархун лёд",
+          "desc": "Травянистый вкус тархуна с освежающим холодком.",
+          "price": 400,
+          "category_key": "zhidkosti",
+          "brand_name": "Skala",
+          "brand_key": "brand19",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p181",
+          "name": "Лимонад лёд",
+          "desc": "Классический лимонад с добавлением прохлады.",
+          "price": 400,
+          "category_key": "zhidkosti",
+          "brand_name": "Skala",
+          "brand_key": "brand19",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p182",
+          "name": "Грейпфрут со льдом",
+          "desc": "Цитрусовый грейпфрут с освежающей прохладой.",
+          "price": 400,
+          "category_key": "zhidkosti",
+          "brand_name": "Skala",
+          "brand_key": "brand19",
+          "stock": 1,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand20": {
+      "products": [
+        {
+          "id": "p183",
+          "name": "Арбуз дыня лёд",
+          "desc": "Освежающий микс арбуза и дыни с прохладой.",
+          "price": 480,
+          "category_key": "zhidkosti",
+          "brand_name": "Mad",
+          "brand_key": "brand20",
+          "stock": 3,
+          "in_reserve": false
+        },
+        {
+          "id": "p184",
+          "name": "Клюква в сахаре",
+          "desc": "Кислая клюква в сладкой глазури.",
+          "price": 480,
+          "category_key": "zhidkosti",
+          "brand_name": "Mad",
+          "brand_key": "brand20",
+          "stock": 3,
+          "in_reserve": false
+        },
+        {
+          "id": "p185",
+          "name": "Виноград лёд",
+          "desc": "Сочный виноград с ледяной свежестью.",
+          "price": 480,
+          "category_key": "zhidkosti",
+          "brand_name": "Mad",
+          "brand_key": "brand20",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p186",
+          "name": "Скитлс",
+          "desc": "Яркие фруктовые конфеты Skittles.",
+          "price": 480,
+          "category_key": "zhidkosti",
+          "brand_name": "Mad",
+          "brand_key": "brand20",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p187",
+          "name": "Дикие ягоды апельсин",
+          "desc": "Ягодный микс с цитрусовыми нотками апельсина.",
+          "price": 480,
+          "category_key": "zhidkosti",
+          "brand_name": "Mad",
+          "brand_key": "brand20",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p188",
+          "name": "Сладкая малина",
+          "desc": "Насыщенная и сладкая малина.",
+          "price": 480,
+          "category_key": "zhidkosti",
+          "brand_name": "Mad",
+          "brand_key": "brand20",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p189",
+          "name": "Лесные ягоды энергетик",
+          "desc": "Микс лесных ягод с энергичным вкусом.",
+          "price": 480,
+          "category_key": "zhidkosti",
+          "brand_name": "Mad",
+          "brand_key": "brand20",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p190",
+          "name": "Арбуз лайм",
+          "desc": "Сочный арбуз с кислинкой лайма.",
+          "price": 480,
+          "category_key": "zhidkosti",
+          "brand_name": "Mad",
+          "brand_key": "brand20",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p191",
+          "name": "Клубника банан лёд",
+          "desc": "Классическое сочетание клубники и банана со льдом.",
+          "price": 480,
+          "category_key": "zhidkosti",
+          "brand_name": "Mad",
+          "brand_key": "brand20",
+          "stock": 3,
+          "in_reserve": false
+        },
+        {
+          "id": "p192",
+          "name": "Черника ежевика дыня",
+          "desc": "Ягодный микс черники и ежевики с дыней.",
+          "price": 480,
+          "category_key": "zhidkosti",
+          "brand_name": "Mad",
+          "brand_key": "brand20",
+          "stock": 2,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "strong"
+    },
+    "brand22": {
+      "products": [
+        {
+          "id": "p193",
+          "name": "Банан лёд",
+          "desc": "Спелый банан с ледяной прохладой.",
+          "price": 430,
+          "category_key": "zhidkosti",
+          "brand_name": "Puffmi",
+          "brand_key": "brand22",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p194",
+          "name": "Персик лёд",
+          "desc": "Сочный персик с освежающим холодком.",
+          "price": 430,
+          "category_key": "zhidkosti",
+          "brand_name": "Puffmi",
+          "brand_key": "brand22",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p196",
+          "name": "Тропический микс",
+          "desc": "Разнообразие тропических фруктов в одном вкусе.",
+          "price": 430,
+          "category_key": "zhidkosti",
+          "brand_name": "Puffmi",
+          "brand_key": "brand22",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p197",
+          "name": "Виноград медовая дыня",
+          "desc": "Сочный виноград и сладкая медовая дыня.",
+          "price": 430,
+          "category_key": "zhidkosti",
+          "brand_name": "Puffmi",
+          "brand_key": "brand22",
+          "stock": 3,
+          "in_reserve": false
+        },
+        {
+          "id": "p198",
+          "name": "Сочная вишня",
+          "desc": "Яркая и насыщенная вишня.",
+          "price": 430,
+          "category_key": "zhidkosti",
+          "brand_name": "Puffmi",
+          "brand_key": "brand22",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p199",
+          "name": "Красный грейпфрут",
+          "desc": "Цитрусовый вкус красного грейпфрута.",
+          "price": 430,
+          "category_key": "zhidkosti",
+          "brand_name": "Puffmi",
+          "brand_key": "brand22",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p200",
+          "name": "Клубника арбуз",
+          "desc": "Классическое сочетание клубники и арбуза.",
+          "price": 430,
+          "category_key": "zhidkosti",
+          "brand_name": "Puffmi",
+          "brand_key": "brand22",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p201",
+          "name": "Белый виноград алоэ",
+          "desc": "Нежный виноград с освежающим алоэ.",
+          "price": 430,
+          "category_key": "zhidkosti",
+          "brand_name": "Puffmi",
+          "brand_key": "brand22",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p202",
+          "name": "Маракуйя киви",
+          "desc": "Экзотическая маракуйя с кислинкой киви.",
+          "price": 430,
+          "category_key": "zhidkosti",
+          "brand_name": "Puffmi",
+          "brand_key": "brand22",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p203",
+          "name": "Черника",
+          "desc": "Насыщенный вкус спелой черники.",
+          "price": 430,
+          "category_key": "zhidkosti",
+          "brand_name": "Puffmi",
+          "brand_key": "brand22",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p204",
+          "name": "Энергетик",
+          "desc": "Яркий и бодрящий вкус энергетика.",
+          "price": 430,
+          "category_key": "zhidkosti",
+          "brand_name": "Puffmi",
+          "brand_key": "brand22",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p205",
+          "name": "Ананасовый лимонад",
+          "desc": "Тропический ананас с лимонадной свежестью.",
+          "price": 430,
+          "category_key": "zhidkosti",
+          "brand_name": "Puffmi",
+          "brand_key": "brand22",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p206",
+          "name": "Черника малина",
+          "desc": "Сладкий ягодный дуэт черники и малины.",
+          "price": 430,
+          "category_key": "zhidkosti",
+          "brand_name": "Puffmi",
+          "brand_key": "brand22",
+          "stock": 0,
+          "in_reserve": true
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand23": {
+      "products": [
+        {
+          "id": "p207",
+          "name": "Имбирный лимонад с малиной",
+          "desc": "Освежающий лимонад с имбирём и малиной.",
+          "price": 430,
+          "category_key": "zhidkosti",
+          "brand_name": "Catswill",
+          "brand_key": "brand23",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p208",
+          "name": "Фанта апельсин с кислой малиной",
+          "desc": "Цитрусовая фанта с кислинкой малины.",
+          "price": 430,
+          "category_key": "zhidkosti",
+          "brand_name": "Catswill",
+          "brand_key": "brand23",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p209",
+          "name": "Кислый виноград лайм",
+          "desc": "Яркий виноград с кислинкой лайма.",
+          "price": 430,
+          "category_key": "zhidkosti",
+          "brand_name": "Catswill",
+          "brand_key": "brand23",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p210",
+          "name": "Кислые ленточки с маракуйей и манго",
+          "desc": "Фруктовые конфеты с маракуйей и манго.",
+          "price": 430,
+          "category_key": "zhidkosti",
+          "brand_name": "Catswill",
+          "brand_key": "brand23",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p211",
+          "name": "Кислые яблочные колечки",
+          "desc": "Яблочные жевательные конфеты с кислинкой.",
+          "price": 430,
+          "category_key": "zhidkosti",
+          "brand_name": "Catswill",
+          "brand_key": "brand23",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p212",
+          "name": "Мамба манго апельсин",
+          "desc": "Жевательные конфеты мамба с манго и апельсином.",
+          "price": 430,
+          "category_key": "zhidkosti",
+          "brand_name": "Catswill",
+          "brand_key": "brand23",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p213",
+          "name": "Чёрная смородина и клюква",
+          "desc": "Ягодный микс смородины и клюквы.",
+          "price": 430,
+          "category_key": "zhidkosti",
+          "brand_name": "Catswill",
+          "brand_key": "brand23",
+          "stock": 1,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand24": {
+      "products": [
+        {
+          "id": "p214",
+          "name": "Дыня кокос",
+          "desc": "Сладкая дыня с кремовым кокосом.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki Lasthapka",
+          "brand_key": "brand24",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p215",
+          "name": "Абрикосовый йогурт",
+          "desc": "Нежный йогурт с абрикосовой сладостью.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki Lasthapka",
+          "brand_key": "brand24",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p216",
+          "name": "Малина кокос",
+          "desc": "Яркая малина с мягким кокосом.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki Lasthapka",
+          "brand_key": "brand24",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p217",
+          "name": "Яблочный лимонад",
+          "desc": "Освежающий лимонад с яблочной кислинкой.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki Lasthapka",
+          "brand_key": "brand24",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p218",
+          "name": "Кокос малина",
+          "desc": "Сливочный кокос с малиновым акцентом.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki Lasthapka",
+          "brand_key": "brand24",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p219",
+          "name": "Двойное яблоко",
+          "desc": "Сладко-кислое сочетание красного и зелёного яблока.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki Lasthapka",
+          "brand_key": "brand24",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p220",
+          "name": "Смородиновый лимонад",
+          "desc": "Цитрусово-ягодный лимонад со смородиной.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki Lasthapka",
+          "brand_key": "brand24",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p221",
+          "name": "Личи виноград мята",
+          "desc": "Экзотический личи с виноградом и мятной прохладой.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki Lasthapka",
+          "brand_key": "brand24",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p222",
+          "name": "Клубничное шампанское",
+          "desc": "Клубника с лёгким игристым акцентом.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki Lasthapka",
+          "brand_key": "brand24",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p223",
+          "name": "Банановый милкшейк",
+          "desc": "Нежный банановый молочный коктейль.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki Lasthapka",
+          "brand_key": "brand24",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p224",
+          "name": "Клубничное мороженое",
+          "desc": "Сливочное мороженое с клубникой.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki Lasthapka",
+          "brand_key": "brand24",
+          "stock": 0,
+          "in_reserve": true
+        }
+      ],
+      "in_reserve": false,
+      "strength": "strong"
+    },
+    "brand25": {
+      "products": [
+        {
+          "id": "p225",
+          "name": "Мятная жвачка",
+          "desc": "Освежающая жевательная резинка с холодком мяты.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Грех & Xylinet",
+          "brand_key": "brand25",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p226",
+          "name": "Ягодный микс",
+          "desc": "Сбалансированное сочетание лесных и садовых ягод.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Грех & Xylinet",
+          "brand_key": "brand25",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p227",
+          "name": "Малина личи лёд",
+          "desc": "Сладкая малина с экзотическим личи и ледяной прохладой.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Грех & Xylinet",
+          "brand_key": "brand25",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p228",
+          "name": "Ежевика малина",
+          "desc": "Насыщенный дуэт ежевики и малины.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Грех & Xylinet",
+          "brand_key": "brand25",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p229",
+          "name": "Киви виноград малина",
+          "desc": "Фруктово-ягодный микс из киви, винограда и малины.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Грех & Xylinet",
+          "brand_key": "brand25",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p230",
+          "name": "Виноград личи мята",
+          "desc": "Сочный виноград и личи с освежающей мятой.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Грех & Xylinet",
+          "brand_key": "brand25",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p231",
+          "name": "Клубника личи",
+          "desc": "Яркая клубника с нежным вкусом личи.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Грех & Xylinet",
+          "brand_key": "brand25",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p232",
+          "name": "Ананас клубника лёд",
+          "desc": "Сладкий ананас и клубника с ледяным акцентом.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Грех & Xylinet",
+          "brand_key": "brand25",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p233",
+          "name": "Двойное яблоко с алоэ",
+          "desc": "Сочный яблочный микс с ноткой алоэ.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Грех & Xylinet",
+          "brand_key": "brand25",
+          "stock": 1,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand26": {
+      "products": [
+        {
+          "id": "p234",
+          "name": "Кола ягоды",
+          "desc": "Газированная кола с ягодным вкусом.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki & Arcade",
+          "brand_key": "brand26",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p235",
+          "name": "Ягодный энергетик",
+          "desc": "Яркий ягодный коктейль с энергетическим акцентом.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki & Arcade",
+          "brand_key": "brand26",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p236",
+          "name": "Черника малина",
+          "desc": "Сладкая черника с кислинкой малины.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki & Arcade",
+          "brand_key": "brand26",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p237",
+          "name": "Арбузный слэш",
+          "desc": "Освежающий арбузный ледяной напиток.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki & Arcade",
+          "brand_key": "brand26",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p238",
+          "name": "Чёрная смородина личи",
+          "desc": "Насыщенная чёрная смородина с экзотическим личи.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki & Arcade",
+          "brand_key": "brand26",
+          "stock": 1,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand27": {
+      "products": [
+        {
+          "id": "p239",
+          "name": "Яблоко малина",
+          "desc": "Сочное зелёное яблоко с яркой малиной.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Angry",
+          "brand_key": "brand27",
+          "stock": 0,
+          "in_reserve": true
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand28": {
+      "products": [
+        {
+          "id": "p240",
+          "name": "Малиновое мороженое",
+          "desc": "Нежное мороженое с вкусом сладкой малины.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki & Hotspot",
+          "brand_key": "brand28",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p241",
+          "name": "Газировка барбарис",
+          "desc": "Освежающая газировка с ягодой барбарис.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki & Hotspot",
+          "brand_key": "brand28",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p242",
+          "name": "Освежающая дыня",
+          "desc": "Сладкая спелая дыня с прохладой.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki & Hotspot",
+          "brand_key": "brand28",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p243",
+          "name": "Клубничное мороженое",
+          "desc": "Нежное сливочное мороженое с клубникой.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki & Hotspot",
+          "brand_key": "brand28",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p244",
+          "name": "Лимонное мороженое",
+          "desc": "Освежающее лимонное мороженое с кислинкой.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki & Hotspot",
+          "brand_key": "brand28",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p245",
+          "name": "Тархун",
+          "desc": "Традиционный травянистый лимонад тархун.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki & Hotspot",
+          "brand_key": "brand28",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p246",
+          "name": "Дыня лёд",
+          "desc": "Сочная дыня с ледяной свежестью.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki & Hotspot",
+          "brand_key": "brand28",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p247",
+          "name": "Крем сода",
+          "desc": "Сливочная газировка крем-сода.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki & Hotspot",
+          "brand_key": "brand28",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p248",
+          "name": "Дюшес",
+          "desc": "Классическая газировка со вкусом груши.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki & Hotspot",
+          "brand_key": "brand28",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p249",
+          "name": "Манго лёд",
+          "desc": "Сладкое манго с охлаждающим эффектом.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki & Hotspot",
+          "brand_key": "brand28",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p250",
+          "name": "Мороженое с киви",
+          "desc": "Фруктовое мороженое с кисло-сладким киви.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki & Hotspot",
+          "brand_key": "brand28",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p251",
+          "name": "Газировка байкал",
+          "desc": "Традиционный вкус газировки Байкал.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki & Hotspot",
+          "brand_key": "brand28",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p252",
+          "name": "Яблоко лёд",
+          "desc": "Сочное яблоко с ледяной свежестью.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki & Hotspot",
+          "brand_key": "brand28",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p253",
+          "name": "Ананас лёд",
+          "desc": "Тропический ананас с холодным акцентом.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki & Hotspot",
+          "brand_key": "brand28",
+          "stock": 1,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "strong"
+    },
+    "brand29": {
+      "products": [
+        {
+          "id": "p254",
+          "name": "Энергетик",
+          "desc": "Бодрящий вкус классического энергетика.",
+          "price": 480,
+          "category_key": "zhidkosti",
+          "brand_name": "Самоубийца",
+          "brand_key": "brand29",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p255",
+          "name": "Вишнёвый холс",
+          "desc": "Освежающая вишня с мятным холодком.",
+          "price": 480,
+          "category_key": "zhidkosti",
+          "brand_name": "Самоубийца",
+          "brand_key": "brand29",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p256",
+          "name": "Энергетик гранат",
+          "desc": "Энергетический напиток с нотами граната.",
+          "price": 480,
+          "category_key": "zhidkosti",
+          "brand_name": "Самоубийца",
+          "brand_key": "brand29",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p257",
+          "name": "Клубника яблоко",
+          "desc": "Сладкая клубника с сочным яблоком.",
+          "price": 480,
+          "category_key": "zhidkosti",
+          "brand_name": "Самоубийца",
+          "brand_key": "brand29",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p258",
+          "name": "Земляника виноград",
+          "desc": "Нежная земляника в сочетании с виноградом.",
+          "price": 480,
+          "category_key": "zhidkosti",
+          "brand_name": "Самоубийца",
+          "brand_key": "brand29",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p416",
+          "name": "Вишня йогурт",
+          "desc": "Нежный йогурт с яркой кислинкой сочной вишни.",
+          "price": 480,
+          "category_key": "zhidkosti",
+          "brand_name": "Самоубийца",
+          "brand_key": "brand29",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p418",
+          "name": "Вишня смородина лёд",
+          "desc": "Классический ягодный дуэт с ледяным выдохом.",
+          "price": 480,
+          "category_key": "zhidkosti",
+          "brand_name": "Самоубийца",
+          "brand_key": "brand29",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p420",
+          "name": "Кола лесные ягоды",
+          "desc": "Узнаваемый вкус колы с сочными лесными ягодами.",
+          "price": 480,
+          "category_key": "zhidkosti",
+          "brand_name": "Самоубийца",
+          "brand_key": "brand29",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p422",
+          "name": "Зелёный скитлс",
+          "desc": "Яркий и кисло-сладкий тропический микс.",
+          "price": 480,
+          "category_key": "zhidkosti",
+          "brand_name": "Самоубийца",
+          "brand_key": "brand29",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p424",
+          "name": "Ананас малина банан",
+          "desc": "Сочное тропическое ассорти со сливочным акцентом.",
+          "price": 480,
+          "category_key": "zhidkosti",
+          "brand_name": "Самоубийца",
+          "brand_key": "brand29",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p426",
+          "name": "Кислое яблоко с ежевикой",
+          "desc": "Освежающая кислинка и глубина ежевичного послевкусия.",
+          "price": 480,
+          "category_key": "zhidkosti",
+          "brand_name": "Самоубийца",
+          "brand_key": "brand29",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p428",
+          "name": "Клубника ежевика мята",
+          "desc": "Сладкие ягоды с освежающей мятной прохладой.",
+          "price": 480,
+          "category_key": "zhidkosti",
+          "brand_name": "Самоубийца",
+          "brand_key": "brand29",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p430",
+          "name": "Арбуз дыня фреш",
+          "desc": "Сладкая летняя свежесть в каждом парении.",
+          "price": 480,
+          "category_key": "zhidkosti",
+          "brand_name": "Самоубийца",
+          "brand_key": "brand29",
+          "stock": 1,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "strong"
+    },
+    "brand30": {
+      "products": [
+        {
+          "id": "p259",
+          "name": "Сочная вишня",
+          "desc": "Яркая и сладкая спелая вишня.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Анархия V1",
+          "brand_key": "brand30",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p260",
+          "name": "Лимон лайм лимонад",
+          "desc": "Цитрусовый лимонад с лимоном и лаймом.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Анархия V1",
+          "brand_key": "brand30",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p261",
+          "name": "Чизкейк с апельсином",
+          "desc": "Нежный чизкейк с апельсиновыми нотками.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Анархия V1",
+          "brand_key": "brand30",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p262",
+          "name": "Вишня кола",
+          "desc": "Газировка кола с вкусом вишни.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Анархия V1",
+          "brand_key": "brand30",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p263",
+          "name": "Компот из персиков",
+          "desc": "Ароматный компот из сладких персиков.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Анархия V1",
+          "brand_key": "brand30",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p264",
+          "name": "Зелёное яблоко лёд",
+          "desc": "Кисловатое зелёное яблоко с холодком.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Анархия V1",
+          "brand_key": "brand30",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p265",
+          "name": "Виноград лёд",
+          "desc": "Сочный виноград с ледяной свежестью.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Анархия V1",
+          "brand_key": "brand30",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p266",
+          "name": "Лимон лайм кола",
+          "desc": "Освежающая кола с лимоном и лаймом.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Анархия V1",
+          "brand_key": "brand30",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p267",
+          "name": "Ананасовый джем с манго",
+          "desc": "Сладкий джем из ананаса и манго.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Анархия V1",
+          "brand_key": "brand30",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p268",
+          "name": "Радужный щербет",
+          "desc": "Яркий и разноцветный фруктовый щербет.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Анархия V1",
+          "brand_key": "brand30",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p269",
+          "name": "Творожный сырок",
+          "desc": "Сливочный творожный десерт.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Анархия V1",
+          "brand_key": "brand30",
+          "stock": 1,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "strong"
+    },
+    "brand31": {
+      "products": [
+        {
+          "id": "p270",
+          "name": "Сладкий ананас",
+          "desc": "Сочный и сладкий вкус спелого ананаса.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Blood",
+          "brand_key": "brand31",
+          "stock": 3,
+          "in_reserve": false
+        },
+        {
+          "id": "p271",
+          "name": "Банановый милкшейк",
+          "desc": "Нежный молочный коктейль с бананом.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Blood",
+          "brand_key": "brand31",
+          "stock": 5,
+          "in_reserve": false
+        },
+        {
+          "id": "p272",
+          "name": "Сочный лимон",
+          "desc": "Яркий цитрусовый вкус лимона.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Blood",
+          "brand_key": "brand31",
+          "stock": 4,
+          "in_reserve": false
+        },
+        {
+          "id": "p273",
+          "name": "Клюквенный лимонад",
+          "desc": "Освежающий лимонад с клюквой.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Blood",
+          "brand_key": "brand31",
+          "stock": 4,
+          "in_reserve": false
+        },
+        {
+          "id": "p274",
+          "name": "Брусничный морс",
+          "desc": "Лёгкий морс из свежей брусники.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Blood",
+          "brand_key": "brand31",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p275",
+          "name": "Чёрный виноград",
+          "desc": "Насыщенный вкус спелого чёрного винограда.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Blood",
+          "brand_key": "brand31",
+          "stock": 4,
+          "in_reserve": false
+        },
+        {
+          "id": "p276",
+          "name": "Малина гранат",
+          "desc": "Яркая малина в сочетании с гранатом.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Blood",
+          "brand_key": "brand31",
+          "stock": 3,
+          "in_reserve": false
+        },
+        {
+          "id": "p277",
+          "name": "Конфета смородина мята",
+          "desc": "Ягодная конфета со смородиной и мятной прохладой.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Blood",
+          "brand_key": "brand31",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p278",
+          "name": "Виноград черника",
+          "desc": "Сладкий виноград с лёгкой черникой.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Blood",
+          "brand_key": "brand31",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p279",
+          "name": "Банан клубника",
+          "desc": "Классическое сочетание клубники и банана.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Blood",
+          "brand_key": "brand31",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p280",
+          "name": "Дыня",
+          "desc": "Сочный и свежий вкус спелой дыни.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Blood",
+          "brand_key": "brand31",
+          "stock": 5,
+          "in_reserve": false
+        },
+        {
+          "id": "p281",
+          "name": "Персиковый лимонад",
+          "desc": "Освежающий лимонад с нотами персика.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Blood",
+          "brand_key": "brand31",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p282",
+          "name": "Тропический микс",
+          "desc": "Яркий микс тропических фруктов.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Blood",
+          "brand_key": "brand31",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p283",
+          "name": "Сочная малина",
+          "desc": "Натуральный вкус спелой малины.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Blood",
+          "brand_key": "brand31",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p284",
+          "name": "Вишня лайм",
+          "desc": "Кисло-сладкое сочетание вишни и лайма.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Blood",
+          "brand_key": "brand31",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p285",
+          "name": "Чёрная смородина",
+          "desc": "Насыщенная свежая чёрная смородина.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Blood",
+          "brand_key": "brand31",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p286",
+          "name": "Классический бабл гам",
+          "desc": "Сладкий вкус классической жвачки.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Blood",
+          "brand_key": "brand31",
+          "stock": 1,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand32": {
+      "products": [
+        {
+          "id": "p287",
+          "name": "Кола со льдом",
+          "desc": "Освежающая классическая кола со льдом.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Dota",
+          "brand_key": "brand32",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p288",
+          "name": "Вишня лайм лёд",
+          "desc": "Яркая вишня с кислинкой лайма и холодком.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Dota",
+          "brand_key": "brand32",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p289",
+          "name": "Манго маракуйя гуава лёд",
+          "desc": "Экзотический микс манго, маракуйи и гуавы со льдом.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Dota",
+          "brand_key": "brand32",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p290",
+          "name": "Манго ананас кокос",
+          "desc": "Тропическое сочетание манго, ананаса и кокоса.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Dota",
+          "brand_key": "brand32",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p291",
+          "name": "Лесные ягоды",
+          "desc": "Сочный микс лесных ягод.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Dota",
+          "brand_key": "brand32",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p292",
+          "name": "Грушевый лимонад",
+          "desc": "Освежающий лимонад с грушей.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Dota",
+          "brand_key": "brand32",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p293",
+          "name": "Манго персик",
+          "desc": "Нежный фруктовый дуэт манго и персика.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Dota",
+          "brand_key": "brand32",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p294",
+          "name": "Энергетик с киви и яблоком",
+          "desc": "Яркий энергетик с нотами киви и яблока.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Dota",
+          "brand_key": "brand32",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p295",
+          "name": "Лимонные дольки в сахаре",
+          "desc": "Сладкие цукаты из лимонных долек.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Dota",
+          "brand_key": "brand32",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p296",
+          "name": "Тропик микс лёд",
+          "desc": "Освежающий тропический микс со льдом.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Dota",
+          "brand_key": "brand32",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p297",
+          "name": "Черника лимон лёд",
+          "desc": "Ягодный вкус черники с лимоном и холодком.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Dota",
+          "brand_key": "brand32",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p298",
+          "name": "Клубнично банановая жвачка",
+          "desc": "Сладкая жвачка со вкусом клубники и банана.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Dota",
+          "brand_key": "brand32",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p299",
+          "name": "Клубничное мохито лёд",
+          "desc": "Клубничный мохито с лёгким холодком.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Dota",
+          "brand_key": "brand32",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p300",
+          "name": "Ананас малина",
+          "desc": "Тропический ананас с ягодной малиной.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Dota",
+          "brand_key": "brand32",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p301",
+          "name": "Апельсин грейпфрут лимон",
+          "desc": "Яркий цитрусовый микс апельсина, грейпфрута и лимона.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Dota",
+          "brand_key": "brand32",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p302",
+          "name": "Клубника киви алоэ",
+          "desc": "Свежий микс клубники, киви и алоэ.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Dota",
+          "brand_key": "brand32",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p303",
+          "name": "Мармеладные мишки с манго",
+          "desc": "Сладкие мармеладные мишки со вкусом манго.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Dota",
+          "brand_key": "brand32",
+          "stock": 1,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand33": {
+      "products": [
+        {
+          "id": "p304",
+          "name": "Кактус",
+          "desc": "Освежающий вкус сочного кактуса.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Dota & Анархия",
+          "brand_key": "brand33",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p305",
+          "name": "Киви",
+          "desc": "Кисло-сладкий вкус спелого киви.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Dota & Анархия",
+          "brand_key": "brand33",
+          "stock": 0,
+          "in_reserve": true
+        }
+      ],
+      "in_reserve": false,
+      "strength": "strong"
+    },
+    "brand34": {
+      "products": [
+        {
+          "id": "p306",
+          "name": "Груша",
+          "desc": "Сочный вкус сладкой груши.",
+          "price": 360,
+          "category_key": "zhidkosti",
+          "brand_name": "BRYZGI",
+          "brand_key": "brand34",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p307",
+          "name": "Сангрии",
+          "desc": "Освежающий вкус винного коктейля с фруктами.",
+          "price": 360,
+          "category_key": "zhidkosti",
+          "brand_name": "BRYZGI",
+          "brand_key": "brand34",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p308",
+          "name": "Кислое яблоко",
+          "desc": "Яркое кислое яблоко.",
+          "price": 360,
+          "category_key": "zhidkosti",
+          "brand_name": "BRYZGI",
+          "brand_key": "brand34",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p309",
+          "name": "Яблочный джекфрукт",
+          "desc": "Необычный микс яблока и джекфрукта.",
+          "price": 360,
+          "category_key": "zhidkosti",
+          "brand_name": "BRYZGI",
+          "brand_key": "brand34",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p310",
+          "name": "Пина колада",
+          "desc": "Классический коктейль с ананасом и кокосом.",
+          "price": 360,
+          "category_key": "zhidkosti",
+          "brand_name": "BRYZGI",
+          "brand_key": "brand34",
+          "stock": 0,
+          "in_reserve": true
+        }
+      ],
+      "in_reserve": false,
+      "strength": "light"
+    },
+    "brand35": {
+      "products": [
+        {
+          "id": "p311",
+          "name": "Яблоко виноград",
+          "desc": "Сочетание яблока и сладкого винограда.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Zeus & Анархия",
+          "brand_key": "brand35",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p312",
+          "name": "Кола",
+          "desc": "Классический вкус газированной колы.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Zeus & Анархия",
+          "brand_key": "brand35",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p313",
+          "name": "Мультифрукт",
+          "desc": "Тропический микс сочных фруктов.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Zeus & Анархия",
+          "brand_key": "brand35",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p314",
+          "name": "Вишня лайм",
+          "desc": "Яркая вишня с кислинкой лайма.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Zeus & Анархия",
+          "brand_key": "brand35",
+          "stock": 0,
+          "in_reserve": true
+        }
+      ],
+      "in_reserve": false,
+      "strength": "strong"
+    },
+    "brand36": {
+      "products": [
+        {
+          "id": "p315",
+          "name": "Ананасовый лимонад",
+          "desc": "Освежающий лимонад с ярким вкусом ананаса.",
+          "price": 400,
+          "category_key": "zhidkosti",
+          "brand_name": "Xylinet",
+          "brand_key": "brand36",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p316",
+          "name": "Апельсиновый лимонад",
+          "desc": "Цитрусовый лимонад с сочным апельсином.",
+          "price": 400,
+          "category_key": "zhidkosti",
+          "brand_name": "Xylinet",
+          "brand_key": "brand36",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p317",
+          "name": "Персиковый лимонад",
+          "desc": "Нежный лимонад с мягким вкусом персика.",
+          "price": 400,
+          "category_key": "zhidkosti",
+          "brand_name": "Xylinet",
+          "brand_key": "brand36",
+          "stock": 0,
+          "in_reserve": true
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand37": {
+      "products": [
+        {
+          "id": "p318",
+          "name": "Клубника банан",
+          "desc": "Классический дуэт сладкой клубники и банана.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "OGGO",
+          "brand_key": "brand37",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p319",
+          "name": "Пина колада",
+          "desc": "Ананасово-кокосовый коктейль «Пина колада».",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "OGGO",
+          "brand_key": "brand37",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p320",
+          "name": "Маракуйя апельсин гуава",
+          "desc": "Тропический микс маракуйи, апельсина и гуавы.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "OGGO",
+          "brand_key": "brand37",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p321",
+          "name": "Мармеладные червячки с колой",
+          "desc": "Сладкий мармелад с освежающим вкусом колы.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "OGGO",
+          "brand_key": "brand37",
+          "stock": 1,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand39": {
+      "products": [
+        {
+          "id": "p322",
+          "name": "Хвоя лимон анис",
+          "desc": "Свежая хвоя с цитрусовой ноткой лимона и лёгким анисовым оттенком.",
+          "price": 390,
+          "category_key": "zhidkosti",
+          "brand_name": "Duall",
+          "brand_key": "brand39",
+          "stock": 0,
+          "in_reserve": true
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand40": {
+      "products": [
+        {
+          "id": "p323",
+          "name": "Вишнёвый сок личи",
+          "desc": "Яркий вкус вишнёвого сока с экзотической сладостью личи.",
+          "price": 380,
+          "category_key": "zhidkosti",
+          "brand_name": "Protest & Malaysian",
+          "brand_key": "brand40",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p324",
+          "name": "Малина банан",
+          "desc": "Сладкая малина в дуэте с нежным бананом.",
+          "price": 380,
+          "category_key": "zhidkosti",
+          "brand_name": "Protest & Malaysian",
+          "brand_key": "brand40",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p325",
+          "name": "Черничный слэш",
+          "desc": "Освежающий холодный напиток с черникой.",
+          "price": 380,
+          "category_key": "zhidkosti",
+          "brand_name": "Protest & Malaysian",
+          "brand_key": "brand40",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p326",
+          "name": "Маракуйя зелёное яблоко",
+          "desc": "Тропическая маракуйя с кисло-сладким яблоком.",
+          "price": 380,
+          "category_key": "zhidkosti",
+          "brand_name": "Protest & Malaysian",
+          "brand_key": "brand40",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p327",
+          "name": "Виноградный мармелад",
+          "desc": "Сладкий мармелад с насыщенным вкусом винограда.",
+          "price": 380,
+          "category_key": "zhidkosti",
+          "brand_name": "Protest & Malaysian",
+          "brand_key": "brand40",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p328",
+          "name": "Грейпфрут апельсин",
+          "desc": "Яркий цитрусовый микс грейпфрута и апельсина.",
+          "price": 380,
+          "category_key": "zhidkosti",
+          "brand_name": "Protest & Malaysian",
+          "brand_key": "brand40",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p329",
+          "name": "Ванильная кола",
+          "desc": "Классическая кола с мягкой ноткой ванили.",
+          "price": 380,
+          "category_key": "zhidkosti",
+          "brand_name": "Protest & Malaysian",
+          "brand_key": "brand40",
+          "stock": 2,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand41": {
+      "products": [
+        {
+          "id": "p330",
+          "name": "Красный апельсин",
+          "desc": "Сочный цитрус с кисло-сладким вкусом красного апельсина.",
+          "price": 370,
+          "category_key": "zhidkosti",
+          "brand_name": "Рик и Морти",
+          "brand_key": "brand41",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p331",
+          "name": "Клубника банан",
+          "desc": "Классическое сочетание клубники и банана.",
+          "price": 370,
+          "category_key": "zhidkosti",
+          "brand_name": "Рик и Морти",
+          "brand_key": "brand41",
+          "stock": 0,
+          "in_reserve": true
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand42": {
+      "products": [
+        {
+          "id": "p332",
+          "name": "Ананасовый лимонад",
+          "desc": "Сочный ананас в сочетании с освежающим лимонадом.",
+          "price": 4,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki & Isterika",
+          "brand_key": "brand42",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p333",
+          "name": "Апельсиновый лимонад",
+          "desc": "Цитрусовый апельсиновый лимонад с яркой свежестью.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki & Isterika",
+          "brand_key": "brand42",
+          "stock": 1,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "strong"
+    },
+    "brand43": {
+      "products": [
+        {
+          "id": "p334",
+          "name": "Мангостин лимон лесные ягоды",
+          "desc": "Экзотический микс мангостина, лимона и лесных ягод.",
+          "price": 400,
+          "category_key": "zhidkosti",
+          "brand_name": "Hotspot",
+          "brand_key": "brand43",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p335",
+          "name": "Ежевика клюква бергамот",
+          "desc": "Яркое сочетание ежевики, кислой клюквы и лёгкой горчинки бергамота.",
+          "price": 400,
+          "category_key": "zhidkosti",
+          "brand_name": "Hotspot",
+          "brand_key": "brand43",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p336",
+          "name": "Клубника ананас апельсин",
+          "desc": "Фруктовый микс клубники, ананаса и апельсина.",
+          "price": 400,
+          "category_key": "zhidkosti",
+          "brand_name": "Hotspot",
+          "brand_key": "brand43",
+          "stock": 4,
+          "in_reserve": false
+        },
+        {
+          "id": "p337",
+          "name": "Мятный тархун красный апельсин",
+          "desc": "Освежающая мята и тархун с кисло-сладким красным апельсином.",
+          "price": 400,
+          "category_key": "zhidkosti",
+          "brand_name": "Hotspot",
+          "brand_key": "brand43",
+          "stock": 1,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "strong"
+    },
+    "brand44": {
+      "products": [
+        {
+          "id": "p338",
+          "name": "Фруктовый мармелад",
+          "desc": "Яркий вкус разноцветного фруктового мармелада.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki & Xylinet",
+          "brand_key": "brand44",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p339",
+          "name": "Грейпфрут энергетик",
+          "desc": "Кисло-сладкий грейпфрут с бодрящей энергией.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki & Xylinet",
+          "brand_key": "brand44",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p340",
+          "name": "Алоэ виноград",
+          "desc": "Нежное алоэ с насыщенным виноградным вкусом.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki & Xylinet",
+          "brand_key": "brand44",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p341",
+          "name": "Арбуз мята",
+          "desc": "Сладкий арбуз с освежающей мятой.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki & Xylinet",
+          "brand_key": "brand44",
+          "stock": 0,
+          "in_reserve": true
+        }
+      ],
+      "in_reserve": false,
+      "strength": "strong"
+    },
+    "brand45": {
+      "products": [
+        {
+          "id": "p342",
+          "name": "Кола лёд",
+          "desc": "Классическая кола с кубиками льда.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Анархия V2",
+          "brand_key": "brand45",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p343",
+          "name": "Барбарис",
+          "desc": "Яркая кисло-сладкая конфета барбарис.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Анархия V2",
+          "brand_key": "brand45",
+          "stock": 0,
+          "in_reserve": true
+        }
+      ],
+      "in_reserve": false,
+      "strength": "strong"
+    },
+    "brand46": {
+      "products": [
+        {
+          "id": "p344",
+          "name": "Манго лёд",
+          "desc": "Сочный манго с холодком льда.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Монашка Ice",
+          "brand_key": "brand46",
+          "stock": 0,
+          "in_reserve": true
+        }
+      ],
+      "in_reserve": false,
+      "strength": "strong"
+    },
+    "brand47": {
+      "products": [
+        {
+          "id": "p345",
+          "name": "Кислая морошка",
+          "desc": "Ягода морошка с выразительной кислинкой.",
+          "price": 460,
+          "category_key": "zhidkosti",
+          "brand_name": "Icefox",
+          "brand_key": "brand47",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p346",
+          "name": "Кислый швепс",
+          "desc": "Газированный вкус швепса с кислой ноткой.",
+          "price": 460,
+          "category_key": "zhidkosti",
+          "brand_name": "Icefox",
+          "brand_key": "brand47",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p347",
+          "name": "Кислый апельсин",
+          "desc": "Цитрусовая свежесть с яркой кислинкой апельсина.",
+          "price": 460,
+          "category_key": "zhidkosti",
+          "brand_name": "Icefox",
+          "brand_key": "brand47",
+          "stock": 0,
+          "in_reserve": true
+        }
+      ],
+      "in_reserve": false,
+      "strength": "strong"
+    },
+    "brand48": {
+      "products": [
+        {
+          "id": "p348",
+          "name": "Сгущёное молоко",
+          "desc": "Нежный вкус сладкого сгущённого молока.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Слово пацана",
+          "brand_key": "brand48",
+          "stock": 1,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand49": {
+      "products": [
+        {
+          "id": "p349",
+          "name": "Манго гуава ананас",
+          "desc": "Тропический микс манго, гуавы и ананаса.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Xylinet & Razeb",
+          "brand_key": "brand49",
+          "stock": 0,
+          "in_reserve": true
+        }
+      ],
+      "in_reserve": false,
+      "strength": "strong"
+    },
+    "brand50": {
+      "products": [
+        {
+          "id": "p350",
+          "name": "Киви лайм тархун",
+          "desc": "Освежающий коктейль из киви, лайма и тархуна.",
+          "price": 415,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki V1/V2",
+          "brand_key": "brand50",
+          "stock": 1,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "strong"
+    },
+    "brand64": {
+      "products": [
+        {
+          "id": "p375",
+          "name": "Кола лёд",
+          "desc": "Освежающая кола со льдом.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki Critical",
+          "brand_key": "brand64",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p376",
+          "name": "Ананас лёд",
+          "desc": "Сладкий ананас с холодком.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki Critical",
+          "brand_key": "brand64",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p377",
+          "name": "Яблочный холс",
+          "desc": "Яркое яблоко с ментоловым эффектом.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki Critical",
+          "brand_key": "brand64",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p378",
+          "name": "Лимонные леденцы",
+          "desc": "Кисло-сладкие лимонные конфетки.",
+          "price": 450,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki Critical",
+          "brand_key": "brand64",
+          "stock": 0,
+          "in_reserve": true
+        }
+      ],
+      "in_reserve": false,
+      "strength": "strong"
+    },
+    "brand65": {
+      "products": [
+        {
+          "id": "p379",
+          "name": "Грейпфрут лимонад",
+          "desc": "Освежающий горьковато-сладкий цитрусовый напиток со льдом.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki Podgon",
+          "brand_key": "brand65",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p380",
+          "name": "Смородина холс",
+          "desc": "Смородиновый холс — это насыщенный вкус чёрной смородины с ярким мятно-ледяным завершением.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki Podgon",
+          "brand_key": "brand65",
+          "stock": 3,
+          "in_reserve": false
+        },
+        {
+          "id": "p381",
+          "name": "Виноградный холс",
+          "desc": "Виноградный холс — сочный спелый виноград с прохладной мятной свежестью.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki Podgon",
+          "brand_key": "brand65",
+          "stock": 3,
+          "in_reserve": false
+        },
+        {
+          "id": "p382",
+          "name": "Виноград мята",
+          "desc": "Виноград мята — насыщенный сладкий виноград с освежающим мятным акцентом.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki Podgon",
+          "brand_key": "brand65",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p383",
+          "name": "Клюква брусника",
+          "desc": "Клюква брусника — кисло-сладкий ягодный тандем с терпкими нотками.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki Podgon",
+          "brand_key": "brand65",
+          "stock": 3,
+          "in_reserve": false
+        },
+        {
+          "id": "p384",
+          "name": "Лимонные червячки",
+          "desc": "Кислые жевательные мармеладные червячки с ярким лимонным вкусом.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki Podgon",
+          "brand_key": "brand65",
+          "stock": 3,
+          "in_reserve": false
+        },
+        {
+          "id": "p385",
+          "name": "Зелёный манго",
+          "desc": "Свежий, кисло-сладкий вкус незрелого манго с зелёными нотками.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki Podgon",
+          "brand_key": "brand65",
+          "stock": 3,
+          "in_reserve": false
+        },
+        {
+          "id": "p386",
+          "name": "Малина гранат",
+          "desc": "Сочный микс сладкой малины и терпкого граната.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki Podgon",
+          "brand_key": "brand65",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p387",
+          "name": "Малина кокос",
+          "desc": "Нежный кокосовый крем со сладким вкусом малины.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki Podgon",
+          "brand_key": "brand65",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p388",
+          "name": "Тропические фрукты",
+          "desc": "Сочный микс спелого манго, ананаса и сладкой маракуйи.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki Podgon",
+          "brand_key": "brand65",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p389",
+          "name": "Брусника в сахаре",
+          "desc": "Кисло-сладкая брусника в сахарной пудре с лёгкой терпкостью.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki Podgon",
+          "brand_key": "brand65",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p390",
+          "name": "Персиковый йогурт",
+          "desc": "Нежный йогурт со спелым сладким персиком и кремовой текстурой.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki Podgon",
+          "brand_key": "brand65",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p391",
+          "name": "Кисло сладкий киви",
+          "desc": "Яркий кисло-сладкий вкус спелого сочного киви.",
+          "price": 350,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki Podgon",
+          "brand_key": "brand65",
+          "stock": 1,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "light"
+    },
+    "brand67": {
+      "products": [
+        {
+          "id": "p452",
+          "name": "Кислый ананасовый сок",
+          "desc": "Тропическая сочность с яркой кислинкой.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki Sour",
+          "brand_key": "brand67",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p454",
+          "name": "Кислый виноград",
+          "desc": "Освежающий вкус зелёного винограда с кислым оттенком.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki Sour",
+          "brand_key": "brand67",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p456",
+          "name": "Кислый энергетик",
+          "desc": "Бодрящий взрыв с выраженной кислой нотой.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki Sour",
+          "brand_key": "brand67",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p458",
+          "name": "Кислая груша с ананасом",
+          "desc": "Нежный фруктовый дуэт с тропической кислотой.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki Sour",
+          "brand_key": "brand67",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p460",
+          "name": "Кислый вишнёвый сок",
+          "desc": "Классическая вишнёвая терпкость с кислым акцентом.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki Sour",
+          "brand_key": "brand67",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p462",
+          "name": "Кислый скитлс",
+          "desc": "Знакомый кисло-сладкий микс с яркой кислинкой.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki Sour",
+          "brand_key": "brand67",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p464",
+          "name": "Кислые мармеладные червячки",
+          "desc": "Вкус любимого мармелада с кислой пудрой.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki Sour",
+          "brand_key": "brand67",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p466",
+          "name": "Кислый виноградный чупа чупс",
+          "desc": "Вкус леденца с сочной кислинкой.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki Sour",
+          "brand_key": "brand67",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p468",
+          "name": "Кислая фруктовая жвачка",
+          "desc": "Взрывная кислота, как от жевательной резинки.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki Sour",
+          "brand_key": "brand67",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p470",
+          "name": "Кислое персиковое желе",
+          "desc": "Нежная сладость персика с кислым послевкусием.",
+          "price": 420,
+          "category_key": "zhidkosti",
+          "brand_name": "Podonki Sour",
+          "brand_key": "brand67",
+          "stock": 2,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    }
+  },
+  "snyus": {
+    "brand51": {
+      "products": [
+        {
+          "id": "p351",
+          "name": "Персиковый чай",
+          "desc": "Ароматный персиковый чай с лёгкой сладостью.",
+          "price": 450,
+          "category_key": "snyus",
+          "brand_name": "ARQA",
+          "brand_key": "brand51",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p352",
+          "name": "Манго маракуйя",
+          "desc": "Экзотическое сочетание манго и маракуйи.",
+          "price": 450,
+          "category_key": "snyus",
+          "brand_name": "ARQA",
+          "brand_key": "brand51",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p353",
+          "name": "Лимон мята",
+          "desc": "Свежий лимон с прохладой мяты.",
+          "price": 450,
+          "category_key": "snyus",
+          "brand_name": "ARQA",
+          "brand_key": "brand51",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p354",
+          "name": "Капучино",
+          "desc": "Насыщенный кофейный вкус с молочной пенкой.",
+          "price": 450,
+          "category_key": "snyus",
+          "brand_name": "ARQA",
+          "brand_key": "brand51",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p355",
+          "name": "Виноград жвачка",
+          "desc": "Сладкий виноград с нотами жвачки.",
+          "price": 450,
+          "category_key": "snyus",
+          "brand_name": "ARQA",
+          "brand_key": "brand51",
+          "stock": 2,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand52": {
+      "products": [
+        {
+          "id": "p356",
+          "name": "Яблочный сок",
+          "desc": "Сочный вкус свежевыжатого яблочного сока.",
+          "price": 450,
+          "category_key": "snyus",
+          "brand_name": "KASTA",
+          "brand_key": "brand52",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p357",
+          "name": "Лимон",
+          "desc": "Классический кислый лимон.",
+          "price": 450,
+          "category_key": "snyus",
+          "brand_name": "KASTA",
+          "brand_key": "brand52",
+          "stock": 3,
+          "in_reserve": false
+        },
+        {
+          "id": "p358",
+          "name": "Апельсиновая конфета",
+          "desc": "Сладкий апельсин в карамельной оболочке.",
+          "price": 450,
+          "category_key": "snyus",
+          "brand_name": "KASTA",
+          "brand_key": "brand52",
+          "stock": 0,
+          "in_reserve": true
+        }
+      ],
+      "in_reserve": false,
+      "strength": "strong"
+    },
+    "brand53": {
+      "products": [
+        {
+          "id": "p359",
+          "name": "Клубника манго жвачка",
+          "desc": "Яркий вкус клубники и манго с жевательной основой.",
+          "price": 400,
+          "category_key": "snyus",
+          "brand_name": "ICEBERG",
+          "brand_key": "brand53",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p360",
+          "name": "Арбуз мята жвачка",
+          "desc": "Сочный арбуз с мятной свежестью и жвачкой.",
+          "price": 400,
+          "category_key": "snyus",
+          "brand_name": "ICEBERG",
+          "brand_key": "brand53",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p361",
+          "name": "Двойная мята",
+          "desc": "Интенсивная мятная прохлада.",
+          "price": 400,
+          "category_key": "snyus",
+          "brand_name": "ICEBERG",
+          "brand_key": "brand53",
+          "stock": 0,
+          "in_reserve": true
+        }
+      ],
+      "in_reserve": false,
+      "strength": "strong"
+    },
+    "brand75": {
+      "products": [
+        {
+          "id": "p556",
+          "name": "Банан",
+          "desc": "Нежная сладость спелого банана.",
+          "price": 350,
+          "category_key": "snyus",
+          "brand_name": "Монашка",
+          "brand_key": "brand75",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p558",
+          "name": "Манго персик",
+          "desc": "Тропический дуэт с сочными нотками.",
+          "price": 350,
+          "category_key": "snyus",
+          "brand_name": "Монашка",
+          "brand_key": "brand75",
+          "stock": 1,
+          "in_reserve": false
+        },
+        {
+          "id": "p560",
+          "name": "Жвачка",
+          "desc": "Знакомый вкус фруктовой жевательной резинки.",
+          "price": 350,
+          "category_key": "snyus",
+          "brand_name": "Монашка",
+          "brand_key": "brand75",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p562",
+          "name": "Лимон мята",
+          "desc": "Освежающий тандем цитруса и ментола.",
+          "price": 350,
+          "category_key": "snyus",
+          "brand_name": "Монашка",
+          "brand_key": "brand75",
+          "stock": 2,
+          "in_reserve": false
+        },
+        {
+          "id": "p564",
+          "name": "Клубника",
+          "desc": "Яркий вкус сочной спелой клубники.",
+          "price": 350,
+          "category_key": "snyus",
+          "brand_name": "Монашка",
+          "brand_key": "brand75",
+          "stock": 1,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "strong"
+    }
+  },
+  "vape": {
+    "brand54": {
+      "products": [
+        {
+          "id": "p362",
+          "name": "Aegis Hero 5 (Синий)",
+          "desc": "Надёжный POD с защитой от влаги и пыли.",
+          "price": 3000,
+          "category_key": "vape",
+          "brand_name": "GeekVape",
+          "brand_key": "brand54",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p476",
+          "name": "Aegis Hero 5 (Красный)",
+          "desc": "Надёжный POD с защитой от влаги и пыли.",
+          "price": 3000,
+          "category_key": "vape",
+          "brand_name": "GeekVape",
+          "brand_key": "brand54",
+          "stock": 0,
+          "in_reserve": true
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand55": {
+      "products": [
+        {
+          "id": "p363",
+          "name": "Xros 5 Mini (Фиолетовый)",
+          "desc": "Стильный и простой POD для повседневного парения.",
+          "price": 1600,
+          "category_key": "vape",
+          "brand_name": "Vaporesso",
+          "brand_key": "brand55",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p364",
+          "name": "Xros 5 Mini (Синий)",
+          "desc": "Стильный и простой POD для повседневного парения.",
+          "price": 1600,
+          "category_key": "vape",
+          "brand_name": "Vaporesso",
+          "brand_key": "brand55",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p472",
+          "name": "Xros 5 Mini (Розовый)",
+          "desc": "Стильный и простой POD для повседневного парения.",
+          "price": 1600,
+          "category_key": "vape",
+          "brand_name": "Vaporesso",
+          "brand_key": "brand55",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p474",
+          "name": "Xros 5 (Фиолетовый)",
+          "desc": "Стильный и простой POD для повседневного парения.",
+          "price": 2500,
+          "category_key": "vape",
+          "brand_name": "Vaporesso",
+          "brand_key": "brand55",
+          "stock": 0,
+          "in_reserve": true
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand56": {
+      "products": [
+        {
+          "id": "p365",
+          "name": "Pasito 2 (Dreamy pink)",
+          "desc": "Компактное POD-устройство с мощным аккумулятором.",
+          "price": 2700,
+          "category_key": "vape",
+          "brand_name": "Smoant",
+          "brand_key": "brand56",
+          "stock": 0,
+          "in_reserve": true
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    }
+  },
+  "ispariteli": {
+    "brand55": {
+      "products": [
+        {
+          "id": "p366",
+          "name": "Xros 0.6 Ом",
+          "desc": "Vaporesso Xros с сопративлением 0.6 Ом.",
+          "price": 300,
+          "category_key": "ispariteli",
+          "brand_name": "Vaporesso",
+          "brand_key": "brand55",
+          "stock": 45,
+          "in_reserve": false
+        },
+        {
+          "id": "p393",
+          "name": "Xros 0.6 Ом",
+          "desc": "Vaporesso Xros с сопративлением 0.6 Ом.",
+          "price": 300,
+          "category_key": "ispariteli",
+          "brand_name": "Vaporesso",
+          "brand_key": "brand55",
+          "stock": 48,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand57": {
+      "products": [
+        {
+          "id": "p367",
+          "name": "B0.2 (50-58 Вт)",
+          "desc": "Испаритель Geek Vape с сопративлением 0.2 Ом, рекомендуемая мощность 50-58 Вт.",
+          "price": 290,
+          "category_key": "ispariteli",
+          "brand_name": "Geek Vape",
+          "brand_key": "brand57",
+          "stock": 44,
+          "in_reserve": false
+        },
+        {
+          "id": "p368",
+          "name": "Картридж (Aegis Hero 2/3)",
+          "desc": "Картридж для Geek Vape Hero 2 и 3.",
+          "price": 400,
+          "category_key": "ispariteli",
+          "brand_name": "Geek Vape",
+          "brand_key": "brand57",
+          "stock": 2,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand56": {
+      "products": [
+        {
+          "id": "p369",
+          "name": "Racer 0.8 Ом",
+          "desc": "Испаритель Smoant Racer с сопративлением 0.8 Ом.",
+          "price": 350,
+          "category_key": "ispariteli",
+          "brand_name": "Smoant",
+          "brand_key": "brand56",
+          "stock": 0,
+          "in_reserve": true
+        },
+        {
+          "id": "p392",
+          "name": "Racer 0.8 Ом",
+          "desc": "Испаритель Smoant Racer с сопративлением 0.8 Ом.",
+          "price": 350,
+          "category_key": "ispariteli",
+          "brand_name": "Smoant",
+          "brand_key": "brand56",
+          "stock": 3,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand59": {
+      "products": [
+        {
+          "id": "p370",
+          "name": "k5 (70-90 Вт)",
+          "desc": "Испарители Pasito k5, мощность 70-90 Вт.",
+          "price": 290,
+          "category_key": "ispariteli",
+          "brand_name": "Pasito",
+          "brand_key": "brand59",
+          "stock": 46,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand60": {
+      "products": [
+        {
+          "id": "p371",
+          "name": "s-coil 0.4 (30-35 Вт)",
+          "desc": "Испаритель Santi s-coil с сопративлением 0.4 Ом, мощность 30-35 Вт.",
+          "price": 230,
+          "category_key": "ispariteli",
+          "brand_name": "Santi",
+          "brand_key": "brand60",
+          "stock": 50,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand61": {
+      "products": [
+        {
+          "id": "p372",
+          "name": "baby 0.6",
+          "desc": "Испаритель Charon baby с сопративлением 0.6 Ом.",
+          "price": 170,
+          "category_key": "ispariteli",
+          "brand_name": "Charon",
+          "brand_key": "brand61",
+          "stock": 5,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand62": {
+      "products": [
+        {
+          "id": "p373",
+          "name": "Картридж 1 Ом.",
+          "desc": "Картридж Minican 1 Ом.",
+          "price": 400,
+          "category_key": "ispariteli",
+          "brand_name": "Minican",
+          "brand_key": "brand62",
+          "stock": 6,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    },
+    "brand63": {
+      "products": [
+        {
+          "id": "p374",
+          "name": "Aio Coil 0.15",
+          "desc": "Испаритель Manto Aio Coil с сопративлением 0.15 Ом.",
+          "price": 290,
+          "category_key": "ispariteli",
+          "brand_name": "Manto",
+          "brand_key": "brand63",
+          "stock": 5,
+          "in_reserve": false
+        }
+      ],
+      "in_reserve": false,
+      "strength": "medium"
+    }
+  }
+}

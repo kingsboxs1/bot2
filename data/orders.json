@@ -1,0 +1,224 @@
+[
+  {
+    "id": "2134dd96",
+    "user_id": "123456789",
+    "items": [
+      {
+        "id": "p10",
+        "name": "Киви маракуйя гуава",
+        "price": 1690,
+        "quantity": 2
+      }
+    ],
+    "total": 3380,
+    "status": "delivered",
+    "phone": "7777777777",
+    "payment_method": "наличные",
+    "created_at": "2025-10-20T21:53:49.089502",
+    "updated_at": "2025-10-20T21:55:24.399148"
+  },
+  {
+    "id": "45a96b8d",
+    "user_id": "123456789",
+    "items": [
+      {
+        "id": "p98",
+        "name": "Киви гуава",
+        "price": 850,
+        "quantity": 2
+      }
+    ],
+    "total": 1700,
+    "status": "pending",
+    "phone": "123123123123",
+    "payment_method": "карта",
+    "created_at": "2025-10-20T23:16:38.708096",
+    "updated_at": "2025-10-20T23:16:38.708101"
+  },
+  {
+    "id": "bd7048a1",
+    "user_id": "123456789",
+    "items": [
+      {
+        "id": "p98",
+        "name": "Киви гуава",
+        "price": 850,
+        "quantity": 2
+      }
+    ],
+    "total": 1700,
+    "status": "pending",
+    "phone": "укук",
+    "payment_method": "карта",
+    "created_at": "2025-10-20T23:18:35.069186",
+    "updated_at": "2025-10-20T23:18:35.069192"
+  },
+  {
+    "id": "e7f9c005",
+    "user_id": "123456789",
+    "items": [
+      {
+        "id": "p98",
+        "name": "Киви гуава",
+        "price": 850,
+        "quantity": 2
+      }
+    ],
+    "total": 1700,
+    "status": "pending",
+    "phone": "123123123123",
+    "payment_method": "карта",
+    "created_at": "2025-10-20T23:19:40.967740",
+    "updated_at": "2025-10-20T23:19:40.967746"
+  },
+  {
+    "id": "5623389f",
+    "user_id": "123456789",
+    "items": [
+      {
+        "id": "p135",
+        "name": "Мятный тик-так",
+        "price": 420,
+        "quantity": 1
+      }
+    ],
+    "total": 420,
+    "status": "pending",
+    "phone": "123123123",
+    "payment_method": "наличные",
+    "created_at": "2025-10-20T23:20:53.368859",
+    "updated_at": "2025-10-20T23:20:53.368868"
+  },
+  {
+    "id": "b23ed8fe",
+    "user_id": "123456789",
+    "items": [
+      {
+        "id": "p10",
+        "name": "Киви маракуйя гуава",
+        "price": 1690,
+        "quantity": 1
+      }
+    ],
+    "total": 1690,
+    "status": "pending",
+    "phone": "123123123132",
+    "payment_method": "карта",
+    "created_at": "2025-10-20T23:21:25.621051",
+    "updated_at": "2025-10-20T23:21:25.621057"
+  },
+  {
+    "id": "9a7d1a85",
+    "user_id": "123456789",
+    "items": [
+      {
+        "id": "p369",
+        "name": "Racer 0.8 Ом",
+        "price": 350,
+        "quantity": 3
+      }
+    ],
+    "total": 1050,
+    "status": "pending",
+    "phone": "123312123",
+    "payment_method": "карта",
+    "created_at": "2025-10-20T23:24:25.278471",
+    "updated_at": "2025-10-20T23:24:25.278476"
+  },
+  {
+    "id": "d3f72408",
+    "user_id": "123456789",
+    "items": [
+      {
+        "id": "p369",
+        "name": "Racer 0.8 Ом",
+        "price": 350,
+        "quantity": 3
+      },
+      {
+        "id": "p156",
+        "name": "Ананас кокос",
+        "price": 480,
+        "quantity": 1
+      }
+    ],
+    "total": 1530,
+    "status": "cancelled",
+    "phone": "ghffgfgh",
+    "payment_method": "карта",
+    "created_at": "2025-10-20T23:26:42.698597",
+    "updated_at": "2025-10-20T23:35:42.480529"
+  },
+  {
+    "id": "1d850471",
+    "user_id": "123456789",
+    "items": [
+      {
+        "id": "p135",
+        "name": "Мятный тик-так",
+        "price": 420,
+        "quantity": 1
+      }
+    ],
+    "total": 420,
+    "status": "cancelled",
+    "phone": "апрапрапр",
+    "payment_method": "карта",
+    "created_at": "2025-10-20T23:33:32.238581",
+    "updated_at": "2025-10-20T23:33:50.408235"
+  },
+  {
+    "id": "48d5bcfb",
+    "user_id": "123456789",
+    "items": [
+      {
+        "id": "p137",
+        "name": "Кислый лимон лайм",
+        "price": 420,
+        "quantity": 1
+      }
+    ],
+    "total": 420,
+    "status": "cancelled",
+    "phone": "ыва",
+    "payment_method": "карта",
+    "created_at": "2025-10-20T23:34:27.979632",
+    "updated_at": "2025-10-20T23:34:59.156381"
+  },
+  {
+    "id": "b97412ab",
+    "user_id": "123456789",
+    "items": [
+      {
+        "id": "p137",
+        "name": "Кислый лимон лайм",
+        "price": 420,
+        "quantity": 1
+      }
+    ],
+    "total": 420,
+    "status": "cancelled",
+    "phone": "чсчсмчсм",
+    "payment_method": "карта",
+    "created_at": "2025-10-20T23:35:16.728103",
+    "updated_at": "2025-10-20T23:35:34.778471"
+  },
+  {
+    "id": "de7ad5e1",
+    "user_id": "123456789",
+    "items": [
+      {
+        "id": "p154",
+        "name": "Вишнёвый компот",
+        "price": 480,
+        "quantity": 1
+      }
+    ],
+    "total": 480,
+    "status": "pending",
+    "phone": "123",
+    "payment_method": "карта",
+    "created_at": "2025-10-20T23:56:50.826616",
+    "updated_at": "2025-10-20T23:56:50.826624"
+  }
+]
